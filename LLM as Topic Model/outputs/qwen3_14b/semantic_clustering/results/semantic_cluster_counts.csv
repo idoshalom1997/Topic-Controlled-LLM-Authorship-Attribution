@@ -1,0 +1,328 @@
+﻿topic_id,topic,n_documents
+0,Cooking,768
+1,Romance,429
+2,Identity,388
+3,Emotions,330
+4,Adventure,329
+5,Resilience,310
+6,Family,305
+7,Segmentation,305
+8,Nature,300
+9,History,286
+10,Personal Growth,278
+11,Baking,277
+12,Deep Learning,276
+13,Education,264
+14,Dishes,263
+15,Politics,245
+16,Government,237
+17,Film Criticism,221
+18,Mystery,216
+19,Produce,215
+20,Music,211
+21,Friendship,210
+22,Cinema,201
+23,Economy,199
+24,Machine Learning,199
+25,Film Genres,196
+26,Life Journey,192
+27,Virtues,192
+28,Medical Imaging,185
+29,Characters,184
+30,Desserts,183
+31,Filmmaking,181
+32,Mental Health,180
+33,Psychology,177
+34,Suffering,177
+35,Careers,175
+36,Sports,173
+37,Fantasy,168
+38,Religion,163
+39,Relationships,161
+40,Business,157
+41,Philosophy,155
+42,Human Rights,152
+43,Resistance,150
+44,Warfare,150
+45,Comedy,149
+46,Conflict,143
+47,Technology,141
+48,Grief,139
+49,Diplomacy,138
+50,Loneliness,136
+51,Research,136
+52,Storytelling,136
+53,Culture,135
+54,Entertainment,133
+55,Community,132
+56,Acting,124
+57,Computer Vision,124
+58,Survival,119
+59,Literature,118
+60,Sauces,118
+61,Science Fiction,118
+62,Leadership,117
+63,Competition,116
+64,Fine Art,116
+65,Ethics,114
+66,Meats,111
+67,Law,109
+68,Society,104
+69,Football,99
+70,Power,98
+71,Charity,96
+72,Video Games,96
+73,Seasonings,93
+74,Inequality,92
+75,Cooperation,89
+76,Dreams,89
+77,Justice,87
+78,Television,85
+79,Urban,83
+80,Awards,80
+81,Medicine,80
+82,Algorithms,79
+83,Crime,76
+84,Environment,76
+85,Music Industry,75
+86,Childhood,74
+87,Ambition,72
+88,Supernatural,72
+89,Countries,71
+90,Discrimination,71
+91,Film Industry,68
+92,Cuisines,67
+93,Military,67
+94,Superheroes,67
+95,Abstractions,66
+96,Healthcare,66
+97,Parenting,66
+98,Support,66
+99,Travel,66
+100,Anxiety,64
+101,Deception,64
+102,Heritage,63
+103,Musicians,63
+104,Dairy,62
+105,Mathematics,62
+106,Image Processing,60
+107,Diseases,59
+108,Heroism,59
+109,Labor,59
+110,Public Opinion,59
+111,Writing,59
+112,Consumers,58
+113,Epidemics,58
+114,Holidays,58
+115,Time,58
+116,Corruption,57
+117,European Union,56
+118,Game Mechanics,56
+119,Death,55
+120,IT Systems,55
+121,Animals,54
+122,Corporate,54
+123,Earth Science,54
+124,Investing,54
+125,Secrets,54
+126,Creativity,53
+127,Energy,53
+128,Human Condition,53
+129,Transport,53
+130,Joy,52
+131,Conspiracy,51
+132,Immigration,51
+133,Public Finance,51
+134,Quantum Physics,51
+135,Seasons,51
+136,Innovation,50
+137,Legacy,50
+138,Numerics,50
+139,Software,50
+140,Spirituality,50
+141,Adolescence,49
+142,Aesthetics,49
+143,Astronomy,49
+144,Elections,49
+145,Optics,49
+146,Cybersecurity,48
+147,Gender,48
+148,Royalty,48
+149,Celebrity,47
+150,Communication,47
+151,Regulation,47
+152,Weather,47
+153,Abuse,46
+154,Architecture,46
+155,Horror,46
+156,Mythology,46
+157,Senses,46
+158,Markets,45
+159,Disasters,44
+160,Social Media,44
+161,Trade,44
+162,Academia,43
+163,Authoritarianism,43
+164,Combat Sports,43
+165,Data Science,43
+166,Franchises,43
+167,Statistics,43
+168,Athletics,42
+169,Automotive,42
+170,Geometry,42
+171,Industry,42
+172,Model Evaluation,42
+173,Personal Finance,42
+174,Journalism,41
+175,Rugby,41
+176,User Experience,41
+177,Historic Wars,40
+178,Diversity,39
+179,Materials,39
+180,Media,39
+181,Privacy,39
+182,Strategy,39
+183,Students,39
+184,Biology,38
+185,Nostalgia,38
+186,Optimization,38
+187,Policing,38
+188,Seafood,38
+189,Streaming,38
+190,Stress,38
+191,Animation,37
+192,Engineering,37
+193,Language,37
+194,Safety,37
+195,Agriculture,36
+196,Combinatorics,36
+197,Finance,36
+198,Marriage,36
+199,AI,35
+200,Music Genres,35
+201,Outdoors,35
+202,Dynamics,34
+203,Night Sky,34
+204,Prices,34
+205,Quantum Computing,34
+206,Broadcasting,33
+207,Coaching,33
+208,Datasets,33
+209,Parties,33
+210,Concerts,32
+211,Telecom,32
+212,World Cultures,32
+213,Serenity,31
+214,Supply Chain,31
+215,Algebra,30
+216,Terrorism,30
+217,Coding Theory,29
+218,Devices,29
+219,Empires,29
+220,Fluids,29
+221,Aviation,28
+222,Dance,28
+223,Events,28
+224,Logic,28
+225,Prisons,28
+226,Uncertainty,28
+227,Conservation,27
+228,Hardware,27
+229,Housing,27
+230,Social Welfare,27
+231,Violence,27
+232,Addiction,26
+233,Computer Science,26
+234,Marketing,26
+235,Recognition,26
+236,Theater,26
+237,Climate,25
+238,Pensions,25
+239,Pharmacology,25
+240,Physics,25
+241,Workplace,25
+242,Annotation,24
+243,Maritime,24
+244,Signal Processing,24
+245,Troubleshooting,24
+246,Warriors,24
+247,Copyright,23
+248,Fraud,23
+249,Networking,23
+250,Economic Theory,22
+251,Internet,22
+252,Plants,22
+253,Robotics,22
+254,Analysis,21
+255,Archaeology,21
+256,Complex Systems,21
+257,Cryptography,21
+258,Design,21
+259,Future,21
+260,Small Towns,21
+261,Aging,20
+262,American Football,20
+263,Audio,20
+264,Comics,20
+265,Condensed Matter,20
+266,Spaceflight,20
+267,Tennis,20
+268,Home,19
+269,Resources,19
+270,Fitness,18
+271,Retail,18
+272,3D Vision,17
+273,Drinks,17
+274,Number Theory,17
+275,Nutrition,17
+276,Productivity,17
+277,Baseball,16
+278,Fashion,16
+279,Leisure,16
+280,NLP,16
+281,Soundtracks,16
+282,Cities,15
+283,Mechanics,15
+284,Photonics,15
+285,Sexuality,15
+286,Genetics,14
+287,Humanitarian,14
+288,Land,14
+289,Photography,14
+290,Remote Sensing,14
+291,Sleep,14
+292,Virtual Reality,14
+293,Disability,13
+294,Ecology,13
+295,Particle Physics,13
+296,Crafts,12
+297,Fandom,12
+298,Medieval,12
+299,Debt,11
+300,Dining,11
+301,Electromagnetics,10
+302,Hockey,10
+303,Microscopy,10
+304,Neuroscience,10
+305,Sports Business,10
+306,Cryptocurrency,9
+307,Cycling,9
+308,Graphics,9
+309,LGBTQ,9
+310,Pets,9
+311,Basketball,8
+312,Biometrics,8
+313,Control Theory,8
+314,Gambling,8
+315,Thermodynamics,8
+316,Everyday Life,6
+317,Motorsport,6
+318,Paleontology,6
+319,Tabletop Games,6
+320,Chemistry,5
+321,Cricket,5
+322,Plasma,5
+323,Snooker,5
+324,Equestrian,4
+325,Patriotism,4
+326,Golf,3

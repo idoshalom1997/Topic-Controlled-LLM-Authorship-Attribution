@@ -1,0 +1,6407 @@
+﻿topic_id,topic,n_documents
+0,cooking,585
+1,recipe,499
+2,love,346
+3,adventure,318
+4,nature,261
+5,baking,239
+6,education,238
+7,history,221
+8,image segmentation,204
+9,friendship,198
+10,deep learning,191
+11,music,191
+12,family,182
+13,machine learning,163
+14,emotion,160
+15,medical imaging,159
+16,identity,146
+17,self discovery,144
+18,mystery,140
+19,dessert,136
+20,ingredient,127
+21,politics,125
+22,film,124
+23,character development,123
+24,hope,122
+25,film review,117
+26,technology,117
+27,career,115
+28,conflict,113
+29,memory,112
+30,resilience,111
+31,mental health,106
+32,vegetable,103
+33,leadership,99
+34,war,99
+35,computer vision,93
+36,comedy,92
+37,cinematography,83
+38,art,80
+39,sauce,80
+40,struggle,79
+41,religion,76
+42,food,75
+43,economy,73
+44,fantasy,73
+45,survival,71
+46,freedom,70
+47,grief,70
+48,community,69
+49,relationship,69
+50,romance,69
+51,competition,68
+52,performance,66
+53,culture,65
+54,peace,65
+55,personal growth,65
+56,science fiction,64
+57,loss,63
+58,dream,61
+59,isolation,59
+60,rebellion,57
+61,government policy,56
+62,power,56
+63,football,55
+64,redemption,55
+65,life,52
+66,loneliness,52
+67,neural network,51
+68,action,50
+69,business,50
+70,growth,50
+71,heroism,50
+72,cinema,48
+73,time,48
+74,faith,47
+75,magic,47
+76,philanthropy,47
+77,legacy,46
+78,chicken,45
+79,crime,45
+80,destiny,45
+81,pasta,45
+82,sport,45
+83,film analysis,44
+84,government,44
+85,television,44
+86,death,43
+87,journey,43
+88,cheese,42
+89,corruption,42
+90,entertainment,42
+91,literature,42
+92,mathematics,41
+93,secret,41
+94,passion,40
+95,poetry,40
+96,research,39
+97,storytelling,39
+98,beauty,38
+99,humor,38
+100,justice,38
+101,betrayal,37
+102,segmentation,37
+103,courage,36
+104,drama,35
+105,gaming,35
+106,healthcare,35
+107,law,35
+108,semantic segmentation,35
+109,philosophy,34
+110,sacrifice,34
+111,award,33
+112,horror,33
+113,dinner,32
+114,environment,32
+115,tourism,32
+116,conspiracy,31
+117,spice,31
+118,charity,30
+119,childhood,30
+120,discovery,30
+121,suspense,30
+122,activism,29
+123,actor,29
+124,animation,29
+125,anxiety,29
+126,artificial intelligence,29
+127,artist,29
+128,band,29
+129,geography,29
+130,herb,29
+131,sorrow,29
+132,superhero,29
+133,communication,28
+134,cookies,28
+135,time travel,28
+136,ambition,27
+137,architecture,27
+138,gratitude,27
+139,journalism,27
+140,poverty,27
+141,sustainability,27
+142,celebration,26
+143,economic impact,26
+144,humanity,26
+145,image processing,26
+146,self reflection,26
+147,society,26
+148,trauma,26
+149,visual effects,26
+150,acting,25
+151,album,25
+152,family dynamics,25
+153,happiness,25
+154,international relations,25
+155,obsession,25
+156,rugby,25
+157,social justice,25
+158,data analysis,24
+159,infrastructure,24
+160,marriage,24
+161,transportation,24
+162,character performance,23
+163,depression,23
+164,identity crisis,23
+165,joy,23
+166,music industry,23
+167,soup,23
+168,thriller,23
+169,violence,23
+170,brexit,22
+171,civil rights,22
+172,cuisine,22
+173,danger,22
+174,investigation,22
+175,support,22
+176,transformation,22
+177,action movie,21
+178,athletics,21
+179,espionage,21
+180,human rights,21
+181,imagination,21
+182,kindness,21
+183,racism,21
+184,salad,21
+185,spirituality,21
+186,supernatural,21
+187,teamwork,21
+188,travel,21
+189,emotional struggle,20
+190,fate,20
+191,finance,20
+192,graph theory,20
+193,grilling,20
+194,guilt,20
+195,historical event,20
+196,resistance,20
+197,social media,20
+198,tennis,20
+199,video game,20
+200,world war ii,20
+201,automotive industry,19
+202,collaboration,19
+203,cooking instructions,19
+204,cultural heritage,19
+205,dance,19
+206,ethics,19
+207,family conflict,19
+208,film critique,19
+209,innovation,19
+210,language,19
+211,night,19
+212,nostalgia,19
+213,quantum mechanics,19
+214,revenge,19
+215,season,19
+216,self doubt,19
+217,suffering,19
+218,agriculture,18
+219,chocolate,18
+220,coaching,18
+221,coming of age,18
+222,computer science,18
+223,desire,18
+224,economic growth,18
+225,entrepreneurship,18
+226,fear,18
+227,military history,18
+228,sugar,18
+229,unity,18
+230,writing,18
+231,biography,17
+232,choice,17
+233,connection,17
+234,consequence,17
+235,deception,17
+236,diversity,17
+237,economic recovery,17
+238,fictional character,17
+239,invention,17
+240,monarchy,17
+241,movie review,17
+242,painting,17
+243,quantum computing,17
+244,science,17
+245,team performance,17
+246,winter,17
+247,academia,16
+248,archaeology,16
+249,compassion,16
+250,longing,16
+251,mythology,16
+252,privacy,16
+253,psychology,16
+254,streaming services,16
+255,actor performance,15
+256,author,15
+257,belonging,15
+258,bullying,15
+259,cake,15
+260,economic policy,15
+261,escape,15
+262,family secret,15
+263,fruit,15
+264,healing,15
+265,hunting,15
+266,inspiration,15
+267,legal dispute,15
+268,moral conflict,15
+269,pain,15
+270,physics,15
+271,power struggle,15
+272,prophecy,15
+273,regret,15
+274,romantic comedy,15
+275,security,15
+276,social issues,15
+277,space exploration,15
+278,trade,15
+279,breakfast,14
+280,convolutional neural network,14
+281,cooking recipe,14
+282,cryptography,14
+283,film industry,14
+284,football transfer,14
+285,health,14
+286,ice cream,14
+287,inflation,14
+288,injury,14
+289,lasagna,14
+290,legend,14
+291,moral dilemma,14
+292,morality,14
+293,murder,14
+294,music performance,14
+295,natural disaster,14
+296,oppression,14
+297,optimization,14
+298,oven,14
+299,photography,14
+300,policy,14
+301,production,14
+302,public service,14
+303,semi-supervised learning,14
+304,spring,14
+305,tax policy,14
+306,algebraic geometry,13
+307,battle,13
+308,boxing,13
+309,climate change,13
+310,commitment,13
+311,customer service,13
+312,dairy,13
+313,exploration,13
+314,film awards,13
+315,free speech,13
+316,life purpose,13
+317,light,13
+318,loyalty,13
+319,motherhood,13
+320,number theory,13
+321,perseverance,13
+322,responsibility,13
+323,strategy,13
+324,tradition,13
+325,truth,13
+326,user experience,13
+327,war film,13
+328,weather,13
+329,algebra,12
+330,algorithm development,12
+331,alliance,12
+332,championship,12
+333,controversy,12
+334,democracy,12
+335,detective,12
+336,electric vehicles,12
+337,empathy,12
+338,family legacy,12
+339,feature extraction,12
+340,geometry,12
+341,government transparency,12
+342,immigration,12
+343,inequality,12
+344,international sports,12
+345,labor,12
+346,meat,12
+347,pandemic impact,12
+348,parenting,12
+349,pastry,12
+350,robotics,12
+351,solitude,12
+352,special effects,12
+353,strength,12
+354,success,12
+355,terrorism,12
+356,treatment,12
+357,virtual reality,12
+358,water,12
+359,acceptance,11
+360,action film,11
+361,algorithm,11
+362,algorithm design,11
+363,algorithm efficiency,11
+364,animals,11
+365,biomedical imaging,11
+366,challenge,11
+367,child development,11
+368,childhood memory,11
+369,cinematic technique,11
+370,corporate fraud,11
+371,cybersecurity,11
+372,design,11
+373,despair,11
+374,diplomacy,11
+375,dressing,11
+376,emotional support,11
+377,employment,11
+378,financial performance,11
+379,fish,11
+380,food preparation,11
+381,future,11
+382,independence,11
+383,innocence,11
+384,investment,11
+385,material science,11
+386,military,11
+387,modeling,11
+388,reflection,11
+389,revolution,11
+390,rock,11
+391,sequel,11
+392,shrimp,11
+393,social isolation,11
+394,soul,11
+395,superhero film,11
+396,topology,11
+397,unsupervised learning,11
+398,urban development,11
+399,vegetarian,11
+400,academic stress,10
+401,acting performance,10
+402,baseball,10
+403,box office,10
+404,celebrity,10
+405,clustering,10
+406,control,10
+407,convolutional network,10
+408,crime drama,10
+409,curse,10
+410,darkness,10
+411,data augmentation,10
+412,determination,10
+413,doubt,10
+414,flour,10
+415,free will,10
+416,frosting,10
+417,insects,10
+418,manufacturing,10
+419,media,10
+420,museum,10
+421,personal life,10
+422,political conflict,10
+423,political controversy,10
+424,public reaction,10
+425,purpose,10
+426,real estate,10
+427,real-time processing,10
+428,reality,10
+429,romantic relationship,10
+430,sandwich,10
+431,self acceptance,10
+432,songwriting,10
+433,stress,10
+434,symbolism,10
+435,uncertainty,10
+436,action sequences,9
+437,actress,9
+438,advocacy,9
+439,beef,9
+440,child,9
+441,city,9
+442,computational efficiency,9
+443,criticism,9
+444,cryptocurrency,9
+445,cultural exchange,9
+446,data security,9
+447,discrimination,9
+448,economic crisis,9
+449,economic development,9
+450,economics,9
+451,election,9
+452,emotional distress,9
+453,engineering,9
+454,event,9
+455,exhibition,9
+456,family relationships,9
+457,fashion,9
+458,financial regulation,9
+459,fluid dynamics,9
+460,gender,9
+461,human condition,9
+462,individuality,9
+463,influence,9
+464,inheritance,9
+465,laser technology,9
+466,manager,9
+467,martial arts,9
+468,natural language processing,9
+469,parental love,9
+470,political corruption,9
+471,political intrigue,9
+472,prize,9
+473,public health,9
+474,quantum information,9
+475,quantum physics,9
+476,quest,9
+477,retirement,9
+478,royal family,9
+479,satellite imagery,9
+480,seasoning,9
+481,self-supervised learning,9
+482,slavery,9
+483,stock market,9
+484,strawberry,9
+485,super bowl,9
+486,surveillance,9
+487,theater,9
+488,theology,9
+489,victory,9
+490,achievement,8
+491,aging,8
+492,airline industry,8
+493,algorithm optimization,8
+494,asylum policy,8
+495,bread making,8
+496,celebrity event,8
+497,character,8
+498,christmas,8
+499,cloud computing,8
+500,combinatorics,8
+501,confidence,8
+502,conflict resolution,8
+503,conservation,8
+504,consumer spending,8
+505,creativity,8
+506,diagnosis,8
+507,disappointment,8
+508,drug use,8
+509,emotional pain,8
+510,energy efficiency,8
+511,european union,8
+512,existence,8
+513,flower,8
+514,forgiveness,8
+515,frying,8
+516,game development,8
+517,government response,8
+518,greed,8
+519,guidance,8
+520,harvest,8
+521,historical drama,8
+522,holiday,8
+523,human spirit,8
+524,learning,8
+525,love story,8
+526,malware,8
+527,market competition,8
+528,music production,8
+529,network analysis,8
+530,neuroscience,8
+531,optics,8
+532,personalization,8
+533,player,8
+534,political campaign,8
+535,political scandal,8
+536,respect,8
+537,satire,8
+538,search,8
+539,sensory experience,8
+540,social class,8
+541,spirit,8
+542,supply chain,8
+543,symptoms,8
+544,taco,8
+545,team,8
+546,therapy,8
+547,trust,8
+548,urban life,8
+549,wrestling,8
+550,academic pressure,7
+551,addiction,7
+552,astronomy,7
+553,autumn,7
+554,balance,7
+555,basketball,7
+556,belief,7
+557,bread,7
+558,broadcasting,7
+559,cinematic storytelling,7
+560,college,7
+561,community engagement,7
+562,community support,7
+563,composition,7
+564,cooking techniques,7
+565,cosmology,7
+566,cosmos,7
+567,currency,7
+568,decision making,7
+569,dipping sauce,7
+570,duty,7
+571,dystopia,7
+572,entanglement,7
+573,entertainment industry,7
+574,film production,7
+575,football match,7
+576,generative adversarial network,7
+577,glaze,7
+578,global health,7
+579,governance,7
+580,government regulation,7
+581,haunting,7
+582,historic architecture,7
+583,home,7
+584,honor,7
+585,ingredient list,7
+586,interest rates,7
+587,italian cuisine,7
+588,loss functions,7
+589,meat dish,7
+590,medication,7
+591,numerical methods,7
+592,party leadership,7
+593,pasta dish,7
+594,personal struggle,7
+595,player performance,7
+596,popular culture,7
+597,producer,7
+598,quantum optics,7
+599,rebirth,7
+600,record label,7
+601,regulation,7
+602,salsa,7
+603,signal processing,7
+604,sleep,7
+605,sound,7
+606,soundtrack,7
+607,stew,7
+608,sweets,7
+609,team dynamics,7
+610,television show,7
+611,time management,7
+612,transfer,7
+613,uncertainty estimation,7
+614,unemployment,7
+615,universe,7
+616,urban planning,7
+617,women's rights,7
+618,adaptation,6
+619,adoption,6
+620,adulthood,6
+621,adversity,6
+622,advertising,6
+623,afterlife,6
+624,apology,6
+625,barbecue,6
+626,business model,6
+627,cancer,6
+628,cancer diagnosis,6
+629,career achievement,6
+630,career change,6
+631,change,6
+632,character comparison,6
+633,character relationships,6
+634,city life,6
+635,consumer electronics,6
+636,critical thinking,6
+637,cultural adaptation,6
+638,curiosity,6
+639,directing,6
+640,disaster,6
+641,drought,6
+642,ecology,6
+643,economic reform,6
+644,emotional abuse,6
+645,emotional conflict,6
+646,emotional depth,6
+647,emotional growth,6
+648,emotional healing,6
+649,empowerment,6
+650,energy,6
+651,environmental impact,6
+652,ethical dilemma,6
+653,existential crisis,6
+654,fantasy world,6
+655,fiction,6
+656,fire,6
+657,fries,6
+658,galaxy,6
+659,game strategy,6
+660,geology,6
+661,global economy,6
+662,harmony,6
+663,healthcare access,6
+664,image restoration,6
+665,industry,6
+666,infrastructure development,6
+667,intellectual property,6
+668,international cooperation,6
+669,investor confidence,6
+670,kingdom,6
+671,legal consequences,6
+672,legal trial,6
+673,linguistics,6
+674,logic,6
+675,marvel cinematic universe,6
+676,mathematical modeling,6
+677,meal preparation,6
+678,medicine,6
+679,migration,6
+680,military conflict,6
+681,military operation,6
+682,moonlight,6
+683,motivation,6
+684,narrative structure,6
+685,object segmentation,6
+686,ocean,6
+687,olympics,6
+688,online shopping,6
+689,optimization algorithm,6
+690,particle method,6
+691,partnership,6
+692,political criticism,6
+693,political reform,6
+694,pop culture,6
+695,protection,6
+696,psychological thriller,6
+697,public safety,6
+698,quantum communication,6
+699,reality tv,6
+700,record,6
+701,renewal,6
+702,representation,6
+703,resignation,6
+704,river,6
+705,salmon,6
+706,sculpture,6
+707,self improvement,6
+708,semiconductors,6
+709,skill development,6
+710,smartphones,6
+711,snow,6
+712,social dynamics,6
+713,social inequality,6
+714,song,6
+715,summer,6
+716,training,6
+717,vegetable dish,6
+718,video game character,6
+719,warrior,6
+720,wine,6
+721,wisdom,6
+722,work,6
+723,accessibility,5
+724,action scenes,5
+725,active matter,5
+726,alfven waves,5
+727,algebraic structures,5
+728,alien encounter,5
+729,american dream,5
+730,animal rights,5
+731,antibiotic resistance,5
+732,apple,5
+733,aspiration,5
+734,athlete,5
+735,atmosphere,5
+736,atrial fibrillation,5
+737,authorship,5
+738,auto labeling,5
+739,automation,5
+740,autonomous driving,5
+741,avocado,5
+742,bankruptcy,5
+743,baseball stadium,5
+744,bayesian inference,5
+745,beef stew,5
+746,boundary detection,5
+747,broadway,5
+748,business leadership,5
+749,cancel culture,5
+750,captivity,5
+751,career transition,5
+752,casserole,5
+753,cataract,5
+754,chaos,5
+755,chicken recipe,5
+756,child abuse,5
+757,christianity,5
+758,cinematic experience,5
+759,classification,5
+760,climate,5
+761,clustering algorithms,5
+762,college applications,5
+763,community service,5
+764,companionship,5
+765,computing,5
+766,conservative party,5
+767,conspiracy theory,5
+768,consumer behavior,5
+769,control systems,5
+770,counterparty risk,5
+771,creation,5
+772,crepes,5
+773,cricket,5
+774,critics,5
+775,cultural conflict,5
+776,cultural preservation,5
+777,currency exchange,5
+778,curriculum,5
+779,data compression,5
+780,data protection,5
+781,decay,5
+782,demographics,5
+783,density functional theory,5
+784,diamond trade,5
+785,dignity,5
+786,disability,5
+787,dividend,5
+788,divorce,5
+789,domain adaptation,5
+790,dough,5
+791,economic decline,5
+792,elastic properties,5
+793,equality,5
+794,eye tracking,5
+795,feminism,5
+796,film adaptation,5
+797,financial crisis,5
+798,financial markets,5
+799,financial stress,5
+800,finite fields,5
+801,finite groups,5
+802,first-time buyers,5
+803,fluid structure interaction,5
+804,football club,5
+805,fuel prices,5
+806,funeral,5
+807,game mechanics,5
+808,garlic,5
+809,gender equality,5
+810,global trade,5
+811,graduation,5
+812,grape varieties,5
+813,hero's journey,5
+814,historical fiction,5
+815,historical site,5
+816,hobbies,5
+817,hopf algebras,5
+818,housing policy,5
+819,human nature,5
+820,human resilience,5
+821,hurricane,5
+822,ice hockey,5
+823,image reconstruction,5
+824,immune system,5
+825,indigenous community,5
+826,infrared imaging,5
+827,international competition,5
+828,international match,5
+829,internet service,5
+830,iris recognition,5
+831,kleisli simulations,5
+832,korean cuisine,5
+833,lamb,5
+834,landscape,5
+835,language learning,5
+836,legal reform,5
+837,life journey,5
+838,local government,5
+839,local history,5
+840,management,5
+841,meat preparation,5
+842,meatballs,5
+843,media representation,5
+844,medical diagnosis,5
+845,medical research,5
+846,mentoring,5
+847,metaphor,5
+848,military base,5
+849,model optimization,5
+850,motorsport,5
+851,music competition,5
+852,musical,5
+853,myth,5
+854,optical communication,5
+855,pandemic response,5
+856,paradox,5
+857,parallel processing,5
+858,party politics,5
+859,pattern avoidance,5
+860,pet health,5
+861,pizza,5
+862,plot structure,5
+863,political conspiracy,5
+864,political ideology,5
+865,political satire,5
+866,prejudice,5
+867,pricing,5
+868,printmaking,5
+869,prison,5
+870,privacy concern,5
+871,probability,5
+872,professional sports,5
+873,professional wrestling,5
+874,public opinion,5
+875,race,5
+876,recognition,5
+877,recovery,5
+878,relationship issues,5
+879,remote sensing,5
+880,retirement benefits,5
+881,reunion,5
+882,rfid technology,5
+883,rivalry,5
+884,rugby match,5
+885,scandal,5
+886,secularism,5
+887,seismic inversion,5
+888,self advocacy,5
+889,self-esteem,5
+890,serenity,5
+891,service contracts,5
+892,set partitions,5
+893,sexual abuse,5
+894,singer,5
+895,sleep apnea,5
+896,snooker,5
+897,soap opera,5
+898,social welfare,5
+899,software patents,5
+900,soup recipe,5
+901,spam regulation,5
+902,spintronics,5
+903,sports drama,5
+904,stars,5
+905,stereotypes,5
+906,suicide,5
+907,superpower,5
+908,swimming,5
+909,team selection,5
+910,technology adoption,5
+911,television series,5
+912,theatre,5
+913,time series analysis,5
+914,tortilla,5
+915,tour,5
+916,tournament,5
+917,tragedy,5
+918,transfer learning,5
+919,underdog story,5
+920,urban culture,5
+921,veterinary advice,5
+922,video analysis,5
+923,video game adaptation,5
+924,village,5
+925,voice acting,5
+926,volcanic activity,5
+927,water conservation,5
+928,wealth,5
+929,weather impact,5
+930,wildlife,5
+931,wildlife monitoring,5
+932,world cup,5
+933,abuse,4
+934,academic career,4
+935,acoustics,4
+936,active transport,4
+937,age,4
+938,air force,4
+939,american football,4
+940,animal welfare,4
+941,animated film,4
+942,art education,4
+943,art history,4
+944,artistry,4
+945,asian cuisine,4
+946,asparagus,4
+947,authority,4
+948,automata,4
+949,autonomous vehicles,4
+950,ballet,4
+951,banach algebra,4
+952,biological systems,4
+953,birth,4
+954,blog awards,4
+955,breakup,4
+956,brexit impact,4
+957,budget,4
+958,budget announcement,4
+959,burrito,4
+960,business acquisition,4
+961,butterflies,4
+962,caramel,4
+963,career struggle,4
+964,category theory,4
+965,celebrity culture,4
+966,celestial imagery,4
+967,ceremony,4
+968,character analysis,4
+969,charity event,4
+970,child behavior,4
+971,class struggle,4
+972,classical music,4
+973,clique-width,4
+974,club management,4
+975,colonial history,4
+976,colonialism,4
+977,colonization,4
+978,comics,4
+979,commerce,4
+980,computational methods,4
+981,computational physics,4
+982,computer graphics,4
+983,condensed matter physics,4
+984,consciousness,4
+985,corporate scandal,4
+986,cost reduction,4
+987,covid-19,4
+988,covid-19 impact,4
+989,cpap machine,4
+990,crab,4
+991,crossplay,4
+992,cultural clash,4
+993,custard,4
+994,customer frustration,4
+995,data loss,4
+996,dc comics,4
+997,decorating,4
+998,defiance,4
+999,development,4
+1000,diagnostics,4
+1001,diary,4
+1002,dielectric elastomer,4
+1003,digital tv,4
+1004,disease,4
+1005,disillusionment,4
+1006,displacement,4
+1007,documentary filmmaking,4
+1008,domain translation,4
+1009,draft,4
+1010,dragon,4
+1011,earth,4
+1012,eggs,4
+1013,election fraud,4
+1014,electron microscopy,4
+1015,elliptic curves,4
+1016,emotional drama,4
+1017,entrepreneur,4
+1018,environmentalism,4
+1019,erbium ion,4
+1020,error correction,4
+1021,erythrocyte fragility,4
+1022,eu policy,4
+1023,evacuation,4
+1024,evaluation metrics,4
+1025,evil eye,4
+1026,executive compensation,4
+1027,exile,4
+1028,exploitation,4
+1029,fairy tale,4
+1030,fantasy adventure,4
+1031,fitness,4
+1032,flavor,4
+1033,foreign investment,4
+1034,fpga architecture,4
+1035,fragility,4
+1036,friendship issues,4
+1037,frustration,4
+1038,fuel costs,4
+1039,fundraising,4
+1040,gameplay mechanics,4
+1041,gender roles,4
+1042,ghost,4
+1043,global expansion,4
+1044,globalization,4
+1045,goulash,4
+1046,government conspiracy,4
+1047,government criticism,4
+1048,government reform,4
+1049,government support,4
+1050,graphic design,4
+1051,group dynamics,4
+1052,group theory,4
+1053,guitar,4
+1054,haunted house,4
+1055,healthcare technology,4
+1056,heaven,4
+1057,heist,4
+1058,historical figure,4
+1059,hollywood,4
+1060,hopelessness,4
+1061,horror film,4
+1062,housing market,4
+1063,human connection,4
+1064,identity discovery,4
+1065,illustration,4
+1066,image analysis,4
+1067,image classification,4
+1068,image clustering,4
+1069,image compression,4
+1070,image enhancement,4
+1071,infection control,4
+1072,infrared emission,4
+1073,international aid,4
+1074,international business,4
+1075,international trade,4
+1076,jacobian conjecture,4
+1077,job creation,4
+1078,jomon period,4
+1079,labyrinth,4
+1080,law enforcement,4
+1081,legal action,4
+1082,lemon,4
+1083,liberal arts,4
+1084,life cycle,4
+1085,life transition,4
+1086,linear systems,4
+1087,live streaming,4
+1088,local governance,4
+1089,logistics,4
+1090,lunar mare,4
+1091,madness,4
+1092,mathematical analysis,4
+1093,matrix computation,4
+1094,meatloaf,4
+1095,media influence,4
+1096,medical prediction,4
+1097,memorial,4
+1098,meteorology,4
+1099,mexican cuisine,4
+1100,military service,4
+1101,model architecture,4
+1102,modular curves,4
+1103,monetary policy,4
+1104,money,4
+1105,moon,4
+1106,multi-task learning,4
+1107,mushrooms,4
+1108,music composition,4
+1109,navy ship,4
+1110,newcastle united,4
+1111,nonlinear optics,4
+1112,numerical analysis,4
+1113,nutrition,4
+1114,nuts,4
+1115,ocean liner,4
+1116,oil prices,4
+1117,online community,4
+1118,optical flow,4
+1119,oscar awards,4
+1120,pandemic,4
+1121,paraphrasing,4
+1122,particle interaction,4
+1123,pasta salad,4
+1124,pension reform,4
+1125,personal conflict,4
+1126,phishing,4
+1127,play,4
+1128,player contract,4
+1129,player feedback,4
+1130,political accountability,4
+1131,political party,4
+1132,pork ribs,4
+1133,potato,4
+1134,preconditioners,4
+1135,product launch,4
+1136,property market,4
+1137,protest,4
+1138,public finance,4
+1139,public transport,4
+1140,public trust,4
+1141,pumpkin,4
+1142,quantum technology,4
+1143,quesadilla,4
+1144,quiche,4
+1145,radio,4
+1146,radioactivity,4
+1147,rainwater harvesting,4
+1148,ransomware,4
+1149,reconciliation,4
+1150,referendum,4
+1151,reform,4
+1152,relational ambiguity,4
+1153,remembrance,4
+1154,restoration,4
+1155,retail,4
+1156,riemann hypothesis,4
+1157,robust control,4
+1158,rock music,4
+1159,romantic drama,4
+1160,sales decline,4
+1161,sausage,4
+1162,scholarship,4
+1163,school,4
+1164,scientific research,4
+1165,scotland,4
+1166,secret society,4
+1167,self care,4
+1168,self-worth,4
+1169,service,4
+1170,set theory,4
+1171,shape bifurcation,4
+1172,ship design,4
+1173,sibling relationship,4
+1174,simplicial poset,4
+1175,six nations,4
+1176,snack,4
+1177,social commentary,4
+1178,social reform,4
+1179,software development,4
+1180,software issue,4
+1181,software update,4
+1182,spectral efficiency,4
+1183,spin squeezing,4
+1184,sports achievement,4
+1185,sports competition,4
+1186,sports entertainment,4
+1187,sports event,4
+1188,sports governance,4
+1189,storm,4
+1190,study habits,4
+1191,super resolution,4
+1192,surface segmentation,4
+1193,task management,4
+1194,teaching,4
+1195,team collaboration,4
+1196,team strategy,4
+1197,telemedicine,4
+1198,thought,4
+1199,torus actions,4
+1200,tournament structure,4
+1201,transformer architecture,4
+1202,treasure,4
+1203,treasure hunt,4
+1204,tree,4
+1205,tv show,4
+1206,type theory,4
+1207,tyranny,4
+1208,uk chart,4
+1209,vaccine development,4
+1210,villain,4
+1211,virtue,4
+1212,virus,4
+1213,visual entailment,4
+1214,vulnerable populations,4
+1215,war trauma,4
+1216,wave propagation,4
+1217,weakly supervised learning,4
+1218,wedding,4
+1219,wine production,4
+1220,work experience,4
+1221,writing advice,4
+1222,yeast,4
+1223,youth,4
+1224,zombie outbreak,4
+1225,abdominal pain,3
+1226,absence,3
+1227,access control,3
+1228,activist,3
+1229,adolescence,3
+1230,affair,3
+1231,ai,3
+1232,algebraic combinatorics,3
+1233,algorithm evaluation,3
+1234,alienation,3
+1235,ancient civilization,3
+1236,animal health,3
+1237,apocalypse,3
+1238,appreciation,3
+1239,arm architecture,3
+1240,arrowverse,3
+1241,artist development,3
+1242,attraction,3
+1243,augmented reality,3
+1244,aviation,3
+1245,aviation industry,3
+1246,aws managed ad,3
+1247,battle strategies,3
+1248,belief propagation,3
+1249,black holes,3
+1250,blueberry,3
+1251,books,3
+1252,boosting algorithms,3
+1253,border security,3
+1254,boundaries,3
+1255,brain imaging,3
+1256,bravery,3
+1257,brexit uncertainty,3
+1258,bribery,3
+1259,brining,3
+1260,broadband access,3
+1261,broth,3
+1262,budget constraints,3
+1263,bureaucracy,3
+1264,business growth,3
+1265,canada,3
+1266,car purchase,3
+1267,carbon emissions,3
+1268,career uncertainty,3
+1269,castle,3
+1270,celebrity performance,3
+1271,celestial,3
+1272,celestial being,3
+1273,champion mechanics,3
+1274,champions league,3
+1275,championship match,3
+1276,charity concert,3
+1277,chicken soup,3
+1278,child marriage,3
+1279,children's literature,3
+1280,chivalry,3
+1281,cinderella,3
+1282,cinematic style,3
+1283,cinnamon,3
+1284,civil liberties,3
+1285,class,3
+1286,class conflict,3
+1287,class imbalance,3
+1288,classic movie,3
+1289,climate policy,3
+1290,closure,3
+1291,cloud gaming,3
+1292,cloud security,3
+1293,club,3
+1294,cluster states,3
+1295,coal train,3
+1296,coalgebraic traces,3
+1297,coding theory,3
+1298,coherent population trapping,3
+1299,cohomology,3
+1300,cold,3
+1301,combat mechanics,3
+1302,combat strategy,3
+1303,comfort,3
+1304,comic book character,3
+1305,communication issues,3
+1306,community conflict,3
+1307,comparison,3
+1308,complex analysis,3
+1309,conductor,3
+1310,confession,3
+1311,consensus building,3
+1312,construction,3
+1313,consumer concerns,3
+1314,consumer protection,3
+1315,consumer rights,3
+1316,consumerism,3
+1317,contextual correlation,3
+1318,contour detection,3
+1319,convection,3
+1320,convenience,3
+1321,convex priors,3
+1322,copyright law,3
+1323,coronavirus impact,3
+1324,corporate governance,3
+1325,corporation,3
+1326,cost of living,3
+1327,crabmeat,3
+1328,cultural adjustment,3
+1329,cultural tradition,3
+1330,culture shock,3
+1331,cycle,3
+1332,cycling,3
+1333,data annotation,3
+1334,data centers,3
+1335,data usage,3
+1336,dating,3
+1337,decline,3
+1338,decoration,3
+1339,deformations,3
+1340,depth maps,3
+1341,dictatorship,3
+1342,digital divide,3
+1343,digital marketing,3
+1344,digital platform,3
+1345,dinosaur,3
+1346,direction,3
+1347,disaster recovery,3
+1348,disaster relief,3
+1349,disaster response,3
+1350,dishes,3
+1351,disney,3
+1352,divine love,3
+1353,document destruction,3
+1354,documentary film,3
+1355,doping,3
+1356,doping scandal,3
+1357,drug intolerance,3
+1358,duck,3
+1359,economic inequality,3
+1360,economic investment,3
+1361,election campaign,3
+1362,election spending,3
+1363,election strategy,3
+1364,emergency response,3
+1365,emotional exhaustion,3
+1366,emotional journey,3
+1367,emotional reflection,3
+1368,emotional themes,3
+1369,empire,3
+1370,energy crisis,3
+1371,engineering applications,3
+1372,environmental conservation,3
+1373,envy,3
+1374,equipment,3
+1375,eu legislation,3
+1376,europe,3
+1377,eurovision history,3
+1378,executive accountability,3
+1379,experimental analysis,3
+1380,experimental design,3
+1381,experimental physics,3
+1382,export decline,3
+1383,exports,3
+1384,extraterrestrial life,3
+1385,extremism,3
+1386,face detection,3
+1387,facial landmark detection,3
+1388,family drama,3
+1389,family support,3
+1390,famine relief,3
+1391,fbi warning,3
+1392,female empowerment,3
+1393,fighting game,3
+1394,figs,3
+1395,file management,3
+1396,film direction,3
+1397,film festival,3
+1398,filmography,3
+1399,financial responsibility,3
+1400,financial struggle,3
+1401,flavoring,3
+1402,focus issues,3
+1403,food production,3
+1404,forbidden subgraphs,3
+1405,force analysis,3
+1406,found footage,3
+1407,four-wave mixing,3
+1408,fractal dimension,3
+1409,funeral music,3
+1410,gadgets,3
+1411,galaxy evolution,3
+1412,gambling,3
+1413,game design,3
+1414,gameplay repetition,3
+1415,gaming industry,3
+1416,gaming strategy,3
+1417,gender inequality,3
+1418,gentleman,3
+1419,global cooperation,3
+1420,golf,3
+1421,government accountability,3
+1422,government control,3
+1423,government debt,3
+1424,government spending,3
+1425,gradient systems,3
+1426,graph cuts,3
+1427,graph entropy,3
+1428,grilled cheese,3
+1429,guacamole,3
+1430,habitat,3
+1431,ham,3
+1432,hardware,3
+1433,health improvement,3
+1434,health issue,3
+1435,healthcare infections,3
+1436,heat transfer,3
+1437,hemolytic anemia,3
+1438,heritage,3
+1439,historical thriller,3
+1440,hockey,3
+1441,holiday movie,3
+1442,holiday season,3
+1443,homesickness,3
+1444,house of lords,3
+1445,human experience,3
+1446,hydration,3
+1447,icing,3
+1448,identity struggle,3
+1449,illness,3
+1450,image cloning,3
+1451,image generation,3
+1452,immigration control,3
+1453,immigration reform,3
+1454,impact,3
+1455,impressionism,3
+1456,independent artists,3
+1457,independent cinema,3
+1458,independent film,3
+1459,inductive types,3
+1460,industrial applications,3
+1461,infection,3
+1462,installation,3
+1463,integrity,3
+1464,intelligence,3
+1465,internal conflict,3
+1466,international law,3
+1467,internet infrastructure,3
+1468,internet regulation,3
+1469,investigative reporting,3
+1470,investor,3
+1471,italy,3
+1472,japanese cuisine,3
+1473,jealousy,3
+1474,job interview,3
+1475,job loss,3
+1476,journaling,3
+1477,laptop issue,3
+1478,lawsuit,3
+1479,learning challenges,3
+1480,legal appeal,3
+1481,legal regulations,3
+1482,legislation,3
+1483,life choices,3
+1484,linear conditioning,3
+1485,loss of self,3
+1486,luxury,3
+1487,machine vision,3
+1488,magnetic properties,3
+1489,manipulation,3
+1490,marinade,3
+1491,market expansion,3
+1492,market growth,3
+1493,material design,3
+1494,materialism,3
+1495,matrix analysis,3
+1496,mcmc sampling,3
+1497,media adaptation,3
+1498,media consumption,3
+1499,media controversy,3
+1500,medieval architecture,3
+1501,mental illness,3
+1502,metamaterial,3
+1503,method detection,3
+1504,microbubble,3
+1505,middle eastern cuisine,3
+1506,military leadership,3
+1507,military parade,3
+1508,military training,3
+1509,mind,3
+1510,mindfulness,3
+1511,missionary work,3
+1512,mixed martial arts,3
+1513,mockumentary,3
+1514,model training,3
+1515,modular forms,3
+1516,monarch,3
+1517,moon geology,3
+1518,moral choice,3
+1519,mourning,3
+1520,movement,3
+1521,movie,3
+1522,movie industry,3
+1523,musician,3
+1524,mythical creature,3
+1525,nanophotonics,3
+1526,national security,3
+1527,nationalism,3
+1528,naval warfare,3
+1529,network architecture,3
+1530,network flow,3
+1531,network optimization,3
+1532,novel,3
+1533,object recognition,3
+1534,online gaming,3
+1535,optical addressing,3
+1536,optical devices,3
+1537,overcoming adversity,3
+1538,paranoia,3
+1539,parking fees,3
+1540,particulate suspensions,3
+1541,patent law,3
+1542,paul mccartney,3
+1543,peerage,3
+1544,personal boundaries,3
+1545,personal transformation,3
+1546,personality,3
+1547,photonic materials,3
+1548,player experience,3
+1549,player welfare,3
+1550,plot,3
+1551,polarization,3
+1552,polenta,3
+1553,police,3
+1554,policy analysis,3
+1555,political coalition,3
+1556,political debate,3
+1557,political education,3
+1558,political stability,3
+1559,political unity,3
+1560,poll,3
+1561,pollination,3
+1562,pop,3
+1563,potato dish,3
+1564,power dynamics,3
+1565,present moment,3
+1566,preserving,3
+1567,prison reform,3
+1568,privilege,3
+1569,problem solving,3
+1570,processors,3
+1571,procrastination,3
+1572,profitability,3
+1573,projective lines,3
+1574,propaganda,3
+1575,prosperity,3
+1576,psychological drama,3
+1577,public apology,3
+1578,public policy,3
+1579,public protest,3
+1580,quantum coherence,3
+1581,quantum correlations,3
+1582,quantum entanglement,3
+1583,quantum measurement,3
+1584,quantum metrology,3
+1585,quantum states,3
+1586,race relations,3
+1587,radio show,3
+1588,railgun technology,3
+1589,rain,3
+1590,recreation,3
+1591,referee,3
+1592,refugee camp,3
+1593,refugee crisis,3
+1594,rehabilitation,3
+1595,reign,3
+1596,rejection,3
+1597,relationship dynamics,3
+1598,renaissance,3
+1599,reputation,3
+1600,rescue,3
+1601,rescue mission,3
+1602,resource allocation,3
+1603,resource efficiency,3
+1604,resources,3
+1605,rest,3
+1606,restaurant experience,3
+1607,restructuring,3
+1608,retirement savings,3
+1609,road network,3
+1610,rock band,3
+1611,roman empire,3
+1612,royalty,3
+1613,rubidium vapor,3
+1614,safety,3
+1615,sales,3
+1616,samurai,3
+1617,sea,3
+1618,security threat,3
+1619,segmentation algorithms,3
+1620,self-expression,3
+1621,self-perception,3
+1622,sensuality,3
+1623,sexuality,3
+1624,shape modeling,3
+1625,ship,3
+1626,silence,3
+1627,simulated data,3
+1628,sisterhood,3
+1629,small town life,3
+1630,sobolev gradient,3
+1631,social anxiety,3
+1632,social equity,3
+1633,social interaction,3
+1634,social norms,3
+1635,societal norms,3
+1636,soft robotics,3
+1637,software analysis,3
+1638,software security,3
+1639,sound design,3
+1640,south africa,3
+1641,spectroscopy,3
+1642,sports career,3
+1643,sports venue,3
+1644,spyware,3
+1645,statistical analysis,3
+1646,stock exchange,3
+1647,story structure,3
+1648,subscription model,3
+1649,superhero movie,3
+1650,supply chain disruption,3
+1651,supply chain issues,3
+1652,support resources,3
+1653,support systems,3
+1654,survey,3
+1655,survey analysis,3
+1656,symbol,3
+1657,system reliability,3
+1658,tang dynasty,3
+1659,teaching methods,3
+1660,team competition,3
+1661,tech industry,3
+1662,technology innovation,3
+1663,telecom infrastructure,3
+1664,television ratings,3
+1665,territory,3
+1666,texture segmentation,3
+1667,theme,3
+1668,toilet paper shortage,3
+1669,tool wear analysis,3
+1670,topological dynamics,3
+1671,trade deficit,3
+1672,transfer news,3
+1673,transition,3
+1674,translation,3
+1675,truth seeking,3
+1676,tsp,3
+1677,turkey,3
+1678,tv show critique,3
+1679,ultrasound technology,3
+1680,uncertainty quantification,3
+1681,unrequited love,3
+1682,user feedback,3
+1683,user interaction,3
+1684,vaccine reaction,3
+1685,visual storytelling,3
+1686,weapon customization,3
+1687,web browser,3
+1688,whale hunting,3
+1689,wireless communication,3
+1690,work life balance,3
+1691,workplace pension,3
+1692,world championship,3
+1693,wrestling event,3
+1694,youth engagement,3
+1695,abba music,2
+1696,abstract expressionism,2
+1697,academic,2
+1698,academic integrity,2
+1699,academic struggle,2
+1700,accountability,2
+1701,accounting scandal,2
+1702,active galactic nuclei,2
+1703,actor portrayal,2
+1704,actor recognition,2
+1705,addiction recovery,2
+1706,adhd challenges,2
+1707,adhd diagnosis,2
+1708,adoption process,2
+1709,adventure racing,2
+1710,advice,2
+1711,affordability,2
+1712,affordance labeling,2
+1713,affordance learning,2
+1714,african culture,2
+1715,air travel,2
+1716,airline operations,2
+1717,alcohol,2
+1718,algebraic multigrid,2
+1719,alma mater,2
+1720,alumni network,2
+1721,alzheimer's disease,2
+1722,american history,2
+1723,ancient magic,2
+1724,animation quality,2
+1725,anime,2
+1726,anomaly detection,2
+1727,anthropology,2
+1728,antitrust,2
+1729,appearance,2
+1730,apple tart,2
+1731,arctic exploration,2
+1732,arsenal football club,2
+1733,art restoration,2
+1734,artifact,2
+1735,artist collaboration,2
+1736,artist support,2
+1737,artistic expression,2
+1738,astrology,2
+1739,asylum reform,2
+1740,athletic performance,2
+1741,attention mechanism,2
+1742,audience engagement,2
+1743,austerity measures,2
+1744,australia,2
+1745,authoritarianism,2
+1746,autoimmune disorder,2
+1747,automotive,2
+1748,autonomous systems,2
+1749,autonomy,2
+1750,award nominations,2
+1751,award recognition,2
+1752,bacterial pathogens,2
+1753,band aid,2
+1754,banking,2
+1755,banking sector,2
+1756,beatles,2
+1757,behavior,2
+1758,belgium,2
+1759,benchmark evaluation,2
+1760,biographical film,2
+1761,biology,2
+1762,biometric identification,2
+1763,biotechnology,2
+1764,birthday,2
+1765,biscuits,2
+1766,blackbirds,2
+1767,blackjack,2
+1768,blessings,2
+1769,blockbuster films,2
+1770,blood disorders,2
+1771,blues,2
+1772,bomb threat,2
+1773,bond,2
+1774,bread baking,2
+1775,british,2
+1776,british actors,2
+1777,british cinema,2
+1778,british film industry,2
+1779,brotherhood,2
+1780,budget leak,2
+1781,building preservation,2
+1782,burden,2
+1783,business innovation,2
+1784,business operations,2
+1785,business strategy,2
+1786,butter,2
+1787,calm,2
+1788,camping,2
+1789,cancer detection,2
+1790,cannes film festival,2
+1791,cardiology,2
+1792,care,2
+1793,career advice,2
+1794,career development,2
+1795,career growth,2
+1796,career impact,2
+1797,cat care,2
+1798,celebrity recognition,2
+1799,celestial mechanics,2
+1800,censorship,2
+1801,character balance,2
+1802,character design,2
+1803,character dynamics,2
+1804,character strength,2
+1805,charity work,2
+1806,cheerleading,2
+1807,chicken pot pie,2
+1808,child welfare,2
+1809,childcare transition,2
+1810,cinematic masterpiece,2
+1811,cinnamon rolls,2
+1812,cityscape,2
+1813,civil war,2
+1814,classic film,2
+1815,classroom activities,2
+1816,clickstream analysis,2
+1817,clickstream data,2
+1818,clinical data,2
+1819,cloning,2
+1820,clustering analysis,2
+1821,cmos integration,2
+1822,coalgebra,2
+1823,cocktail recipe,2
+1824,cognitive science,2
+1825,cold war,2
+1826,collaborative environments,2
+1827,collaborative learning,2
+1828,collecting,2
+1829,collective behavior,2
+1830,color segmentation,2
+1831,combat skills,2
+1832,combat tactics,2
+1833,combinatorial optimization,2
+1834,comedy drama,2
+1835,comic book,2
+1836,communication systems,2
+1837,communication technology,2
+1838,community development,2
+1839,community dynamics,2
+1840,community moderation,2
+1841,community resilience,2
+1842,commutators,2
+1843,company expansion,2
+1844,company history,2
+1845,company management,2
+1846,company performance,2
+1847,company strategy,2
+1848,complexity analysis,2
+1849,composer,2
+1850,computational complexity,2
+1851,computational modeling,2
+1852,computer hardware,2
+1853,concert,2
+1854,condensed matter,2
+1855,conformity,2
+1856,confrontation,2
+1857,confusion,2
+1858,congress,2
+1859,conscience,2
+1860,constitutional law,2
+1861,consumer demand,2
+1862,consumer experience,2
+1863,consumer privacy,2
+1864,consumer safety,2
+1865,contentment,2
+1866,contrast,2
+1867,contrastive registration,2
+1868,cooking ingredients,2
+1869,copyright,2
+1870,coronal funnels,2
+1871,corporate conspiracy,2
+1872,corporate control,2
+1873,corporate responsibility,2
+1874,corporate social responsibility,2
+1875,corporate strategy,2
+1876,cost function,2
+1877,cost management,2
+1878,crafting,2
+1879,crawfish,2
+1880,crawfish etouffee,2
+1881,cremation,2
+1882,crime comedy,2
+1883,crime thriller,2
+1884,crowd wisdom,2
+1885,crowdfunding,2
+1886,ct scans,2
+1887,cte,2
+1888,cte fear,2
+1889,cuba,2
+1890,cult,2
+1891,cult classic,2
+1892,cultural celebration,2
+1893,cultural identity,2
+1894,cultural influence,2
+1895,cultural practices,2
+1896,cultural significance,2
+1897,cultural studies,2
+1898,cupcakes,2
+1899,cybercrime,2
+1900,cycle of abuse,2
+1901,daleks,2
+1902,dark secrets,2
+1903,data backup,2
+1904,data efficiency,2
+1905,data encryption,2
+1906,data imbalance,2
+1907,data labeling,2
+1908,data mining,2
+1909,data overage,2
+1910,data science,2
+1911,data structures,2
+1912,data swapping,2
+1913,dating struggles,2
+1914,davis cup,2
+1915,daycare transition,2
+1916,daylight,2
+1917,deceit,2
+1918,decoherence,2
+1919,defense,2
+1920,denial,2
+1921,detective investigation,2
+1922,detective story,2
+1923,diagnostic tools,2
+1924,dialogue,2
+1925,dice score,2
+1926,differential equations,2
+1927,diffraction limit,2
+1928,digestive system,2
+1929,digital art,2
+1930,digital economy,2
+1931,digital film,2
+1932,digital payment,2
+1933,digital rights,2
+1934,digital sales,2
+1935,digital technology,2
+1936,diluted magnetic semiconductors,2
+1937,directing style,2
+1938,disability representation,2
+1939,disappearance,2
+1940,discography,2
+1941,disease control,2
+1942,disease diagnosis,2
+1943,disease outbreak,2
+1944,disentangled representations,2
+1945,distance,2
+1946,diversity in film,2
+1947,diversity in media,2
+1948,divine,2
+1949,documentary,2
+1950,drivers,2
+1951,driving age,2
+1952,driving laws,2
+1953,drug delivery,2
+1954,drug experience,2
+1955,drug trafficking,2
+1956,duality,2
+1957,duel,2
+1958,dynamical systems,2
+1959,earthquake,2
+1960,ecg analysis,2
+1961,eco-terrorism,2
+1962,economic burden,2
+1963,economic challenges,2
+1964,economic contraction,2
+1965,economic downturn,2
+1966,economic partnership,2
+1967,economic systems,2
+1968,economic theory,2
+1969,ecosystem,2
+1970,ecstasy,2
+1971,eczema,2
+1972,edge detection,2
+1973,education planning,2
+1974,effects,2
+1975,efficiency optimization,2
+1976,effort,2
+1977,electromagnetic propulsion,2
+1978,embedded systems,2
+1979,emotional expression,2
+1980,emotional response,2
+1981,emotional storytelling,2
+1982,emotional vulnerability,2
+1983,emotional well-being,2
+1984,endurance,2
+1985,energy trade,2
+1986,england,2
+1987,ensemble cast,2
+1988,entertainment event,2
+1989,environmental art,2
+1990,environmental sustainability,2
+1991,error detection,2
+1992,ethnicity,2
+1993,eu law,2
+1994,eu regulation,2
+1995,event critique,2
+1996,event hosting,2
+1997,event management,2
+1998,event organization,2
+1999,eviction,2
+2000,evil,2
+2001,excuses,2
+2002,executive leadership,2
+2003,existential confusion,2
+2004,existential struggle,2
+2005,existential themes,2
+2006,existentialism,2
+2007,experience,2
+2008,expression,2
+2009,extracurricular activities,2
+2010,fame,2
+2011,family bond,2
+2012,family crisis,2
+2013,family feud,2
+2014,family film,2
+2015,family history,2
+2016,family life,2
+2017,family pressure,2
+2018,family tragedy,2
+2019,fan engagement,2
+2020,fan reaction,2
+2021,fantasy literature,2
+2022,farewell,2
+2023,fashion industry,2
+2024,father,2
+2025,feature clustering,2
+2026,feature fusion,2
+2027,feature integration,2
+2028,feature learning,2
+2029,federal employment,2
+2030,federer,2
+2031,festival,2
+2032,fiber networks,2
+2033,fiction writing,2
+2034,fictional organization,2
+2035,fictional universe,2
+2036,fighting style,2
+2037,film collective,2
+2038,film industry decline,2
+2039,film premiere,2
+2040,film restoration,2
+2041,financial concern,2
+2042,financial fraud,2
+2043,financial independence,2
+2044,financial misreporting,2
+2045,financial security,2
+2046,financial strain,2
+2047,financial sustainability,2
+2048,flamenco,2
+2049,flight,2
+2050,fluorescence microscopy,2
+2051,folk music,2
+2052,food analysis,2
+2053,food recipe,2
+2054,food recognition,2
+2055,football club management,2
+2056,football impact,2
+2057,football management,2
+2058,football season,2
+2059,forbidden love,2
+2060,formal verification,2
+2061,format war,2
+2062,formula one,2
+2063,fortress history,2
+2064,fourier series,2
+2065,fraud,2
+2066,fraud prevention,2
+2067,french revolution,2
+2068,funding,2
+2069,fuzzy connectivity,2
+2070,game,2
+2071,game fairness,2
+2072,game feedback,2
+2073,game theory,2
+2074,gamification,2
+2075,gaming consoles,2
+2076,gaming culture,2
+2077,garnish,2
+2078,gating mechanism,2
+2079,generative models,2
+2080,generosity,2
+2081,genre,2
+2082,geopolitical tensions,2
+2083,georgian culture,2
+2084,gift,2
+2085,glazed ham,2
+2086,global operations,2
+2087,gothic romance,2
+2088,government action,2
+2089,government corruption,2
+2090,government decision,2
+2091,government formation,2
+2092,government funding,2
+2093,government investment,2
+2094,government leak,2
+2095,government structure,2
+2096,government trust,2
+2097,grace,2
+2098,graph algorithms,2
+2099,graph construction,2
+2100,graphical models,2
+2101,graphics,2
+2102,gravitational waves,2
+2103,grilled vegetables,2
+2104,group decision making,2
+2105,h vector,2
+2106,hacking,2
+2107,hall of fame,2
+2108,hardship,2
+2109,hate,2
+2110,hate speech,2
+2111,hawaiian cuisine,2
+2112,healing factor,2
+2113,health and wellness,2
+2114,health concern,2
+2115,hearing loss,2
+2116,heart,2
+2117,heartbreak,2
+2118,heat transport,2
+2119,height,2
+2120,heist movie,2
+2121,helplessness,2
+2122,hero,2
+2123,hiding,2
+2124,high school,2
+2125,historical comparison,2
+2126,historical conflict,2
+2127,historical setting,2
+2128,historical ties,2
+2129,homelessness,2
+2130,homotopy type theory,2
+2131,hope and resilience,2
+2132,houseplants,2
+2133,human behavior,2
+2134,human computer interaction,2
+2135,human cost,2
+2136,human potential,2
+2137,human relationships,2
+2138,human struggle,2
+2139,human-in-the-loop,2
+2140,human-in-the-loop systems,2
+2141,humanitarian aid,2
+2142,identity verification,2
+2143,illusion,2
+2144,image features,2
+2145,image super resolution,2
+2146,imaging,2
+2147,immortality,2
+2148,inclusivity,2
+2149,income,2
+2150,income inequality,2
+2151,indie music,2
+2152,indonesia,2
+2153,industrial processes,2
+2154,infinite traces,2
+2155,inflammatory bowel disease,2
+2156,information theory,2
+2157,infrastructure damage,2
+2158,injustice,2
+2159,inner peace,2
+2160,inner strength,2
+2161,innocence loss,2
+2162,inquisition,2
+2163,interdisciplinary study,2
+2164,interest,2
+2165,international conflict,2
+2166,international rugby,2
+2167,international sports organization,2
+2168,internet,2
+2169,internet culture,2
+2170,interviews,2
+2171,intimacy,2
+2172,inventor,2
+2173,ireland,2
+2174,jaccard index,2
+2175,jazz,2
+2176,jelly making,2
+2177,job rejection,2
+2178,job satisfaction,2
+2179,job search,2
+2180,job stability,2
+2181,kernel methods,2
+2182,knowledge,2
+2183,korean war,2
+2184,krylov methods,2
+2185,labor market,2
+2186,labor practices,2
+2187,labor rights,2
+2188,labour shortages,2
+2189,land redistribution,2
+2190,land rights,2
+2191,landmark,2
+2192,landscape architecture,2
+2193,laptop recommendation,2
+2194,lasagne,2
+2195,leadership change,2
+2196,leadership conflict,2
+2197,legal battle,2
+2198,legal challenge,2
+2199,legal debate,2
+2200,legal investigation,2
+2201,legal profession,2
+2202,legal settlement,2
+2203,lgbtq,2
+2204,lgbtq portrayal,2
+2205,life and death,2
+2206,life challenges,2
+2207,life direction,2
+2208,life reflection,2
+2209,life transformation,2
+2210,light and darkness,2
+2211,lithuania,2
+2212,livestock industry,2
+2213,local community,2
+2214,location,2
+2215,love loss,2
+2216,lyrics,2
+2217,magical realm,2
+2218,magical world,2
+2219,magnetic field,2
+2220,magnetic materials,2
+2221,manager comment,2
+2222,manager commentary,2
+2223,manager strategy,2
+2224,manga,2
+2225,marital strain,2
+2226,market challenges,2
+2227,market dominance,2
+2228,market dynamics,2
+2229,market impact,2
+2230,market slowdown,2
+2231,market strategy,2
+2232,market trends,2
+2233,marvel universe,2
+2234,match,2
+2235,match result,2
+2236,material properties,2
+2237,materials,2
+2238,math anxiety,2
+2239,math education,2
+2240,mathematical modelling,2
+2241,mathematical structures,2
+2242,mathematical techniques,2
+2243,mathematical theory,2
+2244,measurement technique,2
+2245,mechanical deformation,2
+2246,mechanical properties,2
+2247,media competition,2
+2248,media industry,2
+2249,medical applications,2
+2250,medical condition,2
+2251,medieval,2
+2252,melancholy,2
+2253,melody,2
+2254,mentorship,2
+2255,mercenary,2
+2256,metadata analysis,2
+2257,metadata integration,2
+2258,metal,2
+2259,metamaterial fabrication,2
+2260,microbubble dynamics,2
+2261,migration control,2
+2262,military action,2
+2263,military technology,2
+2264,milk,2
+2265,mimo technology,2
+2266,minerals,2
+2267,mobile devices,2
+2268,mobile gaming,2
+2269,mobile technology,2
+2270,model,2
+2271,model efficiency,2
+2272,model evaluation,2
+2273,model robustness,2
+2274,module theory,2
+2275,modules,2
+2276,monster,2
+2277,monster attack,2
+2278,monte carlo simulation,2
+2279,mortality,2
+2280,motivational speaking,2
+2281,motorways,2
+2282,movie delay,2
+2283,movie performance,2
+2284,movie recommendation,2
+2285,movie release,2
+2286,multi view co training,2
+2287,multimedia,2
+2288,murder mystery,2
+2289,music career,2
+2290,music industry decline,2
+2291,music legacy,2
+2292,music rights,2
+2293,music score,2
+2294,music technology,2
+2295,musical film,2
+2296,mystery solving,2
+2297,napoleonic wars,2
+2298,narrative,2
+2299,narrative complexity,2
+2300,native american relations,2
+2301,natural elements,2
+2302,natural phenomena,2
+2303,natural resources,2
+2304,naval ship,2
+2305,navy operations,2
+2306,negativity,2
+2307,negotiation,2
+2308,network construction,2
+2309,network dynamics,2
+2310,neuroimaging,2
+2311,new artists,2
+2312,new beginnings,2
+2313,nfl,2
+2314,night sky,2
+2315,nightmare,2
+2316,noise reduction,2
+2317,noisy labels,2
+2318,non symmetric matrices,2
+2319,nonlinear dynamics,2
+2320,nonprofit,2
+2321,nonprofit work,2
+2322,nonsoluble length,2
+2323,numerical simulation,2
+2324,obituary,2
+2325,object detection,2
+2326,observation,2
+2327,oil,2
+2328,online fundraising,2
+2329,online media,2
+2330,opera,2
+2331,opinion,2
+2332,opinion conflict,2
+2333,opinion formation,2
+2334,optical cavity,2
+2335,optical networks,2
+2336,optical physics,2
+2337,optical systems,2
+2338,optimization techniques,2
+2339,optoelectronics,2
+2340,orchestration,2
+2341,organized crime,2
+2342,oscillatory networks,2
+2343,pancake,2
+2344,pandemic effects,2
+2345,pandemic recovery,2
+2346,paradise,2
+2347,paradise lost,2
+2348,paraguay,2
+2349,parallel universes,2
+2350,parameter dependence,2
+2351,parent-child relationship,2
+2352,parental anxiety,2
+2353,parenting concern,2
+2354,paris,2
+2355,parliamentary reform,2
+2356,parody,2
+2357,party negotiations,2
+2358,past,2
+2359,patent reform,2
+2360,patience,2
+2361,pattern formation,2
+2362,pattern recognition,2
+2363,pension funds,2
+2364,perception,2
+2365,perceptual parsing,2
+2366,perfectionism,2
+2367,persistence,2
+2368,personal development,2
+2369,personal experience,2
+2370,personal freedom,2
+2371,personal relationships,2
+2372,personal sacrifice,2
+2373,personal space,2
+2374,personality traits,2
+2375,peruvian cuisine,2
+2376,pharmaceutical industry,2
+2377,phase space,2
+2378,photon interference,2
+2379,pilot,2
+2380,platform compatibility,2
+2381,player commitment,2
+2382,player frustration,2
+2383,playwright,2
+2384,plot analysis,2
+2385,plot twist,2
+2386,poland,2
+2387,police force,2
+2388,policy making,2
+2389,political activism,2
+2390,political alliance,2
+2391,political ambition,2
+2392,political cooperation,2
+2393,political dissent,2
+2394,political engagement,2
+2395,political influence,2
+2396,political inquiry,2
+2397,political negotiation,2
+2398,political polarization,2
+2399,political pressure,2
+2400,political resignation,2
+2401,political thriller,2
+2402,popularity,2
+2403,portraits,2
+2404,portugal,2
+2405,portuguese history,2
+2406,post-apocalyptic,2
+2407,post-apocalyptic society,2
+2408,pottery,2
+2409,practice,2
+2410,premed,2
+2411,premier league,2
+2412,preparation,2
+2413,presenters,2
+2414,price difference,2
+2415,pricing factors,2
+2416,pricing strategy,2
+2417,pride,2
+2418,prime numbers,2
+2419,princess,2
+2420,principal component analysis,2
+2421,prison management,2
+2422,prison standards,2
+2423,privacy features,2
+2424,privacy violation,2
+2425,privatization,2
+2426,probability analysis,2
+2427,product diversification,2
+2428,product features,2
+2429,product review,2
+2430,professional,2
+2431,professional help,2
+2432,profit,2
+2433,programming languages,2
+2434,projections,2
+2435,psychiatry,2
+2436,psychological horror,2
+2437,psychological trauma,2
+2438,puberty,2
+2439,public debt,2
+2440,public figure,2
+2441,public space,2
+2442,publishing,2
+2443,quantum algorithms,2
+2444,quantum computation,2
+2445,quantum cryptography,2
+2446,quantum field theory,2
+2447,racial injustice,2
+2448,racing events,2
+2449,radio station,2
+2450,rational surfaces,2
+2451,ravioli,2
+2452,real madrid,2
+2453,real world data,2
+2454,reality show,2
+2455,reconstruction,2
+2456,reformation,2
+2457,refuge,2
+2458,refugee,2
+2459,refugee rights,2
+2460,regional analysis,2
+2461,regional geography,2
+2462,regional inequality,2
+2463,relationship uncertainty,2
+2464,relaxation,2
+2465,religious freedom,2
+2466,remote work,2
+2467,renewable energy,2
+2468,repetition,2
+2469,replication,2
+2470,reporting system,2
+2471,research methodology,2
+2472,research survey,2
+2473,resistance movement,2
+2474,resource constraints,2
+2475,resource optimization,2
+2476,resource scarcity,2
+2477,retail experience,2
+2478,retirement age,2
+2479,return,2
+2480,review,2
+2481,rice,2
+2482,riding,2
+2483,road safety,2
+2484,road trip,2
+2485,roasting,2
+2486,romantic conflict,2
+2487,romantic feelings,2
+2488,rome,2
+2489,roommate conflict,2
+2490,rosemary,2
+2491,royal lineage,2
+2492,rugby league,2
+2493,rugby sevens,2
+2494,rugby tournament,2
+2495,russia,2
+2496,safety concerns,2
+2497,sage,2
+2498,sanctuary,2
+2499,sat formulas,2
+2500,sauce preparation,2
+2501,scalability,2
+2502,scam,2
+2503,scholarship misuse,2
+2504,school days,2
+2505,school environment,2
+2506,school life,2
+2507,school shooting,2
+2508,school stress,2
+2509,science communication,2
+2510,scientific discovery,2
+2511,scones,2
+2512,scottish premiership,2
+2513,screenplay,2
+2514,screenwriting,2
+2515,seafood,2
+2516,search for purpose,2
+2517,seasonal change,2
+2518,second chance,2
+2519,security measures,2
+2520,selection,2
+2521,self,2
+2522,self-belief,2
+2523,self-confidence,2
+2524,selflessness,2
+2525,series ending,2
+2526,service provider,2
+2527,sexual harassment,2
+2528,ship operations,2
+2529,shopping,2
+2530,sibling bond,2
+2531,sight,2
+2532,signal transduction,2
+2533,sin,2
+2534,singularities,2
+2535,sister,2
+2536,sisterly bond,2
+2537,skateboarding,2
+2538,skepticism,2
+2539,sleep issues,2
+2540,small town,2
+2541,small town secrets,2
+2542,smart cities,2
+2543,social acceptance,2
+2544,social critique,2
+2545,social gathering,2
+2546,social hardship,2
+2547,social integration,2
+2548,social mobility,2
+2549,social policy,2
+2550,social pressure,2
+2551,social status,2
+2552,societal collapse,2
+2553,software performance,2
+2554,solar wind,2
+2555,solidarity,2
+2556,songwriter,2
+2557,soulmate,2
+2558,sound production,2
+2559,south america,2
+2560,spam,2
+2561,spam control,2
+2562,spatial modeling,2
+2563,spatial statistics,2
+2564,speedster,2
+2565,spicy food,2
+2566,spiritual guidance,2
+2567,spiritual journey,2
+2568,sports comedy,2
+2569,sports history,2
+2570,squad selection,2
+2571,stability analysis,2
+2572,star wars,2
+2573,startups,2
+2574,state formation,2
+2575,stew recipe,2
+2576,stigma,2
+2577,stir fry,2
+2578,storyline,2
+2579,storytelling techniques,2
+2580,streaming competition,2
+2581,streaming impact,2
+2582,streaming platforms,2
+2583,striker acquisition,2
+2584,struggle for survival,2
+2585,stunt performer,2
+2586,subscription service,2
+2587,subsidies,2
+2588,suburban life,2
+2589,supernatural curse,2
+2590,supernatural powers,2
+2591,supervised learning,2
+2592,supply constraints,2
+2593,sustainable development,2
+2594,symphony,2
+2595,synchronization,2
+2596,synthetic data,2
+2597,syrup,2
+2598,systemic bias,2
+2599,tabletop gaming,2
+2600,talent,2
+2601,tariffs,2
+2602,tax,2
+2603,team management,2
+2604,team rivalry,2
+2605,team victory,2
+2606,technical issue,2
+2607,technology competition,2
+2608,technology investment,2
+2609,teen pregnancy,2
+2610,teenage experience,2
+2611,teenagers,2
+2612,telecom,2
+2613,telecom competition,2
+2614,telecom fraud,2
+2615,telecom law,2
+2616,telecommunications,2
+2617,telecommunications industry,2
+2618,telekinesis,2
+2619,television industry,2
+2620,test drive,2
+2621,testimony,2
+2622,text data,2
+2623,texture analysis,2
+2624,theft,2
+2625,theoretical analysis,2
+2626,theoretical physics,2
+2627,theory,2
+2628,tissue segmentation,2
+2629,tostada,2
+2630,tournament draw,2
+2631,tournament strategy,2
+2632,toxic relationship,2
+2633,trade tensions,2
+2634,training facility,2
+2635,transformer model,2
+2636,transformers,2
+2637,transparency,2
+2638,transport infrastructure,2
+2639,transportation policy,2
+2640,trauma recovery,2
+2641,travel demand,2
+2642,travel industry,2
+2643,treason,2
+2644,tropical cyclones,2
+2645,true love,2
+2646,true story,2
+2647,tv ratings,2
+2648,twilight,2
+2649,typing software,2
+2650,ultrasound,2
+2651,understanding,2
+2652,underwater,2
+2653,unresolved feelings,2
+2654,urban landscape,2
+2655,urban segmentation,2
+2656,vaccination,2
+2657,value,2
+2658,vampire,2
+2659,vampire horror,2
+2660,variational methods,2
+2661,vegetable recipe,2
+2662,vegetable soup,2
+2663,vehicle defense,2
+2664,vengeance,2
+2665,video game analysis,2
+2666,video game review,2
+2667,video streaming,2
+2668,vincent van gogh,2
+2669,vineyard,2
+2670,visual aesthetics,2
+2671,visuals,2
+2672,volunteering,2
+2673,voters,2
+2674,voting,2
+2675,war battle,2
+2676,war impact,2
+2677,war strategy,2
+2678,warfare,2
+2679,warhammer,2
+2680,weak supervision,2
+2681,weapon development,2
+2682,weapon strategy,2
+2683,weapon usage,2
+2684,weaponry,2
+2685,weather systems,2
+2686,weighted projective lines,2
+2687,well posedness,2
+2688,whimsy,2
+2689,whipped cream,2
+2690,whistleblower,2
+2691,white privilege,2
+2692,windows compatibility,2
+2693,winemaking techniques,2
+2694,winter memories,2
+2695,wish,2
+2696,women,2
+2697,work ethic,2
+2698,work stress,2
+2699,workplace,2
+2700,workplace challenges,2
+2701,writer,2
+2702,yearning,2
+2703,zeta function,2
+2704,1970s culture,1
+2705,1970s society,1
+2706,2d crystals,1
+2707,3d classification,1
+2708,3d modeling,1
+2709,3d object recognition,1
+2710,3d reconstruction,1
+2711,3d shape modeling,1
+2712,3d technology,1
+2713,3d vision,1
+2714,5g internet,1
+2715,European film industry,1
+2716,Sweden,1
+2717,abba,1
+2718,abdication,1
+2719,abelian subalgebras,1
+2720,abilities,1
+2721,abstinence,1
+2722,abstract art,1
+2723,academic contributions,1
+2724,academic dedication,1
+2725,academic failure,1
+2726,academic planning,1
+2727,academic research,1
+2728,accident,1
+2729,accomplishment,1
+2730,account linking,1
+2731,account security,1
+2732,accounting misconduct,1
+2733,accuracy degradation,1
+2734,acoustic analogy,1
+2735,acquisition,1
+2736,acting awards,1
+2737,acting career,1
+2738,acting categories,1
+2739,action cinema,1
+2740,action sports,1
+2741,active contour model,1
+2742,active galactic nucleus,1
+2743,active learning,1
+2744,actor casting,1
+2745,actor reunion,1
+2746,actress portrayal,1
+2747,adamantium,1
+2748,additive deformations,1
+2749,adele acting debut,1
+2750,adhd,1
+2751,administration,1
+2752,administrative division,1
+2753,admiration,1
+2754,adolescent development,1
+2755,adult challenges,1
+2756,adult humor,1
+2757,adult perspective,1
+2758,adventure quest,1
+2759,adverse reactions,1
+2760,advertising revenue,1
+2761,aesthetics,1
+2762,affection,1
+2763,affordable housing,1
+2764,affordance detection,1
+2765,africa,1
+2766,afrofuturism,1
+2767,age and freedom,1
+2768,age of sigmar,1
+2769,age related changes,1
+2770,age restrictions,1
+2771,ageing population,1
+2772,ageism,1
+2773,agricultural commodities,1
+2774,agricultural development,1
+2775,agricultural industry,1
+2776,agriculture sector,1
+2777,ai development,1
+2778,ai limitations,1
+2779,aid donations,1
+2780,aids research,1
+2781,air pollution,1
+2782,airline costs,1
+2783,airline fees,1
+2784,airline profitability,1
+2785,airline recovery,1
+2786,airport operations,1
+2787,airport setting,1
+2788,albanese variety,1
+2789,album rankings,1
+2790,alchemy,1
+2791,alcoholism,1
+2792,algorithm analysis,1
+2793,algorithm complexity,1
+2794,alien contact,1
+2795,alien invasion,1
+2796,alien language,1
+2797,alien life,1
+2798,aliens,1
+2799,alliance building,1
+2800,allied countries,1
+2801,allied powers,1
+2802,allies,1
+2803,almonds,1
+2804,alternating current,1
+2805,ambiance,1
+2806,ambiguity,1
+2807,american cinema,1
+2808,amsterdam,1
+2809,anatomical structure extraction,1
+2810,anatomical structures,1
+2811,anatomy,1
+2812,ancestors,1
+2813,ancient architecture,1
+2814,ancient books,1
+2815,ancient culture,1
+2816,ancient force,1
+2817,ancient history,1
+2818,ancient near eastern civilizations,1
+2819,angel,1
+2820,animal behavior,1
+2821,animal bond,1
+2822,animal characteristics,1
+2823,animal communication,1
+2824,animal cruelty,1
+2825,animal culling,1
+2826,animal imagery,1
+2827,animal symbolism,1
+2828,animated movies,1
+2829,annotation,1
+2830,annotation efficiency,1
+2831,annotation reduction,1
+2832,annotation techniques,1
+2833,anti-corruption measures,1
+2834,anti-hunting,1
+2835,antwerp,1
+2836,ap classes,1
+2837,apathy,1
+2838,app issues,1
+2839,app troubleshooting,1
+2840,apple dominance,1
+2841,apple pie,1
+2842,apprenticeship,1
+2843,apps,1
+2844,architectural history,1
+2845,architecture design,1
+2846,ark survival evolved,1
+2847,armor perk,1
+2848,arrangement,1
+2849,arranger,1
+2850,arson,1
+2851,art collection,1
+2852,art materials,1
+2853,art showcase,1
+2854,art struggle,1
+2855,art supplies,1
+2856,art theory,1
+2857,artificial life,1
+2858,artist compensation,1
+2859,artist critique,1
+2860,artist management,1
+2861,artist rights,1
+2862,artist struggle,1
+2863,artistic community,1
+2864,artistic creation,1
+2865,artistic film,1
+2866,artistic growth,1
+2867,artistic obsession,1
+2868,artistic struggle,1
+2869,arts patron,1
+2870,aspiring artist,1
+2871,assassination plot,1
+2872,assassins,1
+2873,assertiveness,1
+2874,assyriology,1
+2875,asteroid,1
+2876,astronaut,1
+2877,astronaut dream,1
+2878,astronomical observations,1
+2879,astrophysical models,1
+2880,asylum,1
+2881,asylum process,1
+2882,asymptotic behavior,1
+2883,atari 2600,1
+2884,atheism,1
+2885,athlete development,1
+2886,athletic achievement,1
+2887,athletic career,1
+2888,athletic competition,1
+2889,athletic concerns,1
+2890,athleticism,1
+2891,athletics controversy,1
+2892,athletics federation,1
+2893,atmospheric music,1
+2894,atmospheric processes,1
+2895,atmospheric setting,1
+2896,atomic coherence,1
+2897,atomic layer deposition,1
+2898,atomic vapors,1
+2899,atp rankings,1
+2900,attracting set,1
+2901,audio equipment,1
+2902,audio interface compatibility,1
+2903,audio recording,1
+2904,audio technology,1
+2905,australian sports,1
+2906,austria,1
+2907,austro-hungarian empire,1
+2908,authentic relationships,1
+2909,authenticity,1
+2910,author reputation,1
+2911,auto industry slowdown,1
+2912,automata theory,1
+2913,automobile,1
+2914,automotive design,1
+2915,automotive manufacturing,1
+2916,autoregressive modeling,1
+2917,autoregressive models,1
+2918,autumn dance,1
+2919,availability zones,1
+2920,aviation challenges,1
+2921,aviation emissions,1
+2922,aviation tax,1
+2923,awards and honors,1
+2924,awards ceremony,1
+2925,awareness,1
+2926,baby nap schedule,1
+2927,background analysis,1
+2928,background interference,1
+2929,background radiation,1
+2930,background suppression,1
+2931,bacon,1
+2932,bacterial enzymes,1
+2933,bafta ceremony,1
+2934,baking instructions,1
+2935,baking techniques,1
+2936,ballad,1
+2937,banana,1
+2938,band formation,1
+2939,band hiatus,1
+2940,band history,1
+2941,band influence,1
+2942,bandwidth management,1
+2943,banking crisis,1
+2944,barcelona,1
+2945,barriers,1
+2946,barriers to entry,1
+2947,barriers to opportunity,1
+2948,basic commodities,1
+2949,basketball statistics,1
+2950,batman,1
+2951,batman universe,1
+2952,batman villain,1
+2953,battery drain,1
+2954,battle against evil,1
+2955,battle history,1
+2956,battle of blenheim,1
+2957,battle outcome,1
+2958,battle tactics,1
+2959,battleship,1
+2960,bayesian deep learning,1
+2961,bayesian framework,1
+2962,bayesian methods,1
+2963,bayesian optimization,1
+2964,bayesian statistics,1
+2965,bbc,1
+2966,bbc criticism,1
+2967,bbc radio,1
+2968,bbc standards,1
+2969,beach,1
+2970,beam control,1
+2971,beans,1
+2972,beat generation,1
+2973,beef recipe,1
+2974,beer,1
+2975,bees,1
+2976,beginner frustration,1
+2977,behavior and ecology,1
+2978,behavior change,1
+2979,behavioral equivalence,1
+2980,belarus,1
+2981,belgium travel,1
+2982,benchmark datasets,1
+2983,betting,1
+2984,betting rules,1
+2985,biblical studies,1
+2986,bicycle comfort,1
+2987,bicycle review,1
+2988,bike,1
+2989,bike modification,1
+2990,bike review,1
+2991,bilateral relations,1
+2992,bioethics,1
+2993,biological analysis,1
+2994,biological imaging,1
+2995,biological networks,1
+2996,biological processes,1
+2997,biomarker estimation,1
+2998,biomathematics,1
+2999,biomedical engineering,1
+3000,biometric authentication,1
+3001,biometric security,1
+3002,biometric technology,1
+3003,biomimicry,1
+3004,biopic,1
+3005,biosecurity,1
+3006,biosecurity measures,1
+3007,bipoc portrayal,1
+3008,birds,1
+3009,birth of man,1
+3010,bishop,1
+3011,black hole accretion,1
+3012,black women,1
+3013,bliss,1
+3014,blockchain,1
+3015,blogging,1
+3016,blood cell analysis,1
+3017,blood cells,1
+3018,blues music,1
+3019,board games,1
+3020,boarding school,1
+3021,body composition,1
+3022,body image,1
+3023,bohemian lifestyle,1
+3024,bollywood drama,1
+3025,bond yields,1
+3026,book adaptation,1
+3027,booker prize,1
+3028,boolean formulas,1
+3029,boolean logic,1
+3030,border control,1
+3031,border issues,1
+3032,boredom,1
+3033,bose-einstein condensate,1
+3034,botanical garden,1
+3035,botany,1
+3036,boundary conditions,1
+3037,boundary representation,1
+3038,bounty hunter,1
+3039,box office success,1
+3040,boxer,1
+3041,boxing match,1
+3042,boy band,1
+3043,brain segmentation,1
+3044,brain-computer interfaces,1
+3045,brand growth,1
+3046,brand integration,1
+3047,brand value,1
+3048,branding,1
+3049,brands,1
+3050,brazil,1
+3051,bread recipe,1
+3052,brewing,1
+3053,brexit concerns,1
+3054,brexit controversy,1
+3055,brexit negotiations,1
+3056,brine,1
+3057,british art,1
+3058,british culture,1
+3059,british empire,1
+3060,british peerage,1
+3061,broadband,1
+3062,broadband competition,1
+3063,broadband growth,1
+3064,broadband internet,1
+3065,broadcast history,1
+3066,broadcast rights,1
+3067,broadcasting rights,1
+3068,browser competition,1
+3069,browser performance,1
+3070,brussels,1
+3071,brussels airport,1
+3072,buddhism,1
+3073,budget deficit,1
+3074,budget impact,1
+3075,budget planning,1
+3076,budget travel,1
+3077,bulk solids,1
+3078,business challenges,1
+3079,business competition,1
+3080,business development,1
+3081,business divestment,1
+3082,business expansion,1
+3083,business impact,1
+3084,business management,1
+3085,business partnership,1
+3086,business performance,1
+3087,business process outsourcing,1
+3088,business regulation,1
+3089,business restructuring,1
+3090,business success,1
+3091,business sustainability,1
+3092,business venture,1
+3093,butterfly effect,1
+3094,butterfly species,1
+3095,cable tv,1
+3096,calculus,1
+3097,california,1
+3098,campaign,1
+3099,campaign spending,1
+3100,campaign suspension,1
+3101,campfire,1
+3102,canadian culture,1
+3103,cancellation,1
+3104,cancer treatment,1
+3105,cannabis,1
+3106,cannellini beans,1
+3107,canning,1
+3108,capital investment,1
+3109,capitalism,1
+3110,caramel sauce,1
+3111,carbon tax,1
+3112,carboniferous,1
+3113,card counting,1
+3114,cardinals,1
+3115,cardiovascular disease,1
+3116,career choice,1
+3117,career conflict,1
+3118,career dissatisfaction,1
+3119,career doubt,1
+3120,career legacy,1
+3121,career milestone,1
+3122,career opportunity,1
+3123,career planning,1
+3124,career success,1
+3125,career titles,1
+3126,caregiver mystery,1
+3127,carnival,1
+3128,carrier dissatisfaction,1
+3129,case study,1
+3130,cash crunch,1
+3131,casino,1
+3132,casino industry,1
+3133,cassette tapes,1
+3134,caste system,1
+3135,castile and leon,1
+3136,casting,1
+3137,cat behavior,1
+3138,catholic resistance,1
+3139,catholicism,1
+3140,causes of illness,1
+3141,cautionary tale,1
+3142,cave,1
+3143,cave exploration,1
+3144,celebrity announcement,1
+3145,celebrity conflict,1
+3146,celebrity controversy,1
+3147,celebrity death,1
+3148,celebrity entertainment,1
+3149,celebrity hosts,1
+3150,celebrity legacy,1
+3151,celebrity reunion,1
+3152,celestial bodies,1
+3153,celestial phenomena,1
+3154,cell signaling,1
+3155,cellular communication,1
+3156,cellular signaling,1
+3157,central bank,1
+3158,ceo appointment,1
+3159,champion analysis,1
+3160,championship challenge,1
+3161,change detection,1
+3162,chaos theory,1
+3163,character abilities,1
+3164,character absence,1
+3165,character biography,1
+3166,character build,1
+3167,character chemistry,1
+3168,character controversy,1
+3169,character critique,1
+3170,character customization,1
+3171,character drama,1
+3172,character emotions,1
+3173,character interactions,1
+3174,character lineage,1
+3175,character portrayal,1
+3176,character struggle,1
+3177,character study,1
+3178,charity music,1
+3179,charity technology,1
+3180,charleston,1
+3181,charlie chaplin,1
+3182,charts,1
+3183,cheating,1
+3184,cheerleading competition,1
+3185,cheese fries,1
+3186,cheese mixture,1
+3187,cheese recipe,1
+3188,cheesecake,1
+3189,chelsea,1
+3190,chemical processes,1
+3191,chemical reactions,1
+3192,cherry picking,1
+3193,chess,1
+3194,chicago,1
+3195,child and adolescent mental health,1
+3196,child bride,1
+3197,child soldier,1
+3198,childbirth,1
+3199,childcare,1
+3200,childhood experiences,1
+3201,childhood fear,1
+3202,childhood friendship,1
+3203,childhood loss,1
+3204,childhood nostalgia,1
+3205,childhood perception,1
+3206,childhood resilience,1
+3207,childhood trauma,1
+3208,children's books,1
+3209,children's story,1
+3210,china,1
+3211,china studies,1
+3212,china trade,1
+3213,chinese culture,1
+3214,chipotle glaze,1
+3215,chloroplasts,1
+3216,cinema experience,1
+3217,cinema preservation,1
+3218,cinema promotion,1
+3219,cinema recovery,1
+3220,cinema technology,1
+3221,cinema trends,1
+3222,cinematic art,1
+3223,cinematic legacy,1
+3224,cinematic universe,1
+3225,city development,1
+3226,city services,1
+3227,civic engagement,1
+3228,civil conflict,1
+3229,civil disobedience,1
+3230,civil engineering,1
+3231,civil lawsuit,1
+3232,clan leadership,1
+3233,class balance,1
+3234,class mechanics,1
+3235,class reunion,1
+3236,classic cinema,1
+3237,classic game,1
+3238,classification accuracy,1
+3239,cleaning,1
+3240,cleaning automation,1
+3241,clearances,1
+3242,clinical applications,1
+3243,clinical management,1
+3244,clinical psychology,1
+3245,closing event,1
+3246,clothing,1
+3247,cloud infrastructure,1
+3248,cloud redundancy,1
+3249,cloud services,1
+3250,club finances,1
+3251,club loyalty,1
+3252,club negotiations,1
+3253,club ownership,1
+3254,club relationships,1
+3255,club rivalry,1
+3256,club takeover,1
+3257,cluster computing,1
+3258,cluster state generation,1
+3259,cmos technology,1
+3260,coach commentary,1
+3261,coach comments,1
+3262,coaching careers,1
+3263,coaching relationships,1
+3264,coal,1
+3265,coalition government,1
+3266,coastal,1
+3267,coastal defences,1
+3268,coastal defense,1
+3269,coastal village,1
+3270,coconut,1
+3271,code analysis,1
+3272,code breaking,1
+3273,code quality,1
+3274,coding,1
+3275,coffee shop,1
+3276,cognitive architectures,1
+3277,cognitive development,1
+3278,cognitive psychology,1
+3279,coherence,1
+3280,coherent states,1
+3281,coinbase,1
+3282,cold weather,1
+3283,collaboration features,1
+3284,collaborative translation,1
+3285,college football,1
+3286,colloidal crystals,1
+3287,colonial america,1
+3288,color,1
+3289,color images,1
+3290,combat,1
+3291,combat action,1
+3292,combat experience,1
+3293,combat system,1
+3294,comedian,1
+3295,comics universe,1
+3296,commemorative event,1
+3297,communication challenges,1
+3298,communication problems,1
+3299,communism,1
+3300,community access,1
+3301,community activism,1
+3302,community bonds,1
+3303,community center,1
+3304,community concern,1
+3305,community decline,1
+3306,community division,1
+3307,community impact,1
+3308,community interaction,1
+3309,community involvement,1
+3310,community management,1
+3311,community pressure,1
+3312,community rebuilding,1
+3313,community representation,1
+3314,community response,1
+3315,community solidarity,1
+3316,community threat,1
+3317,community trauma,1
+3318,commutative algebra,1
+3319,commutative rings,1
+3320,commutator order,1
+3321,commutator structure,1
+3322,company acquisition,1
+3323,company finances,1
+3324,company founding,1
+3325,company growth,1
+3326,company leadership,1
+3327,comparison bias,1
+3328,competition among clubs,1
+3329,competition fairness,1
+3330,competition history,1
+3331,competition manipulation,1
+3332,competition standings,1
+3333,complaining,1
+3334,complex networks,1
+3335,complex systems,1
+3336,compression,1
+3337,compulsory heterosexuality,1
+3338,computational semantics,1
+3339,computational theory,1
+3340,computer aided diagnosis,1
+3341,computer error,1
+3342,computer security,1
+3343,computers,1
+3344,concealment,1
+3345,concentrator design,1
+3346,concessions,1
+3347,concurrency,1
+3348,concurrent systems,1
+3349,condemnation,1
+3350,condiment,1
+3351,conditional random fields,1
+3352,condolence,1
+3353,conducting,1
+3354,confederation,1
+3355,confidence analysis,1
+3356,confidence issues,1
+3357,confidence loss,1
+3358,confidence measure,1
+3359,confidence scoring,1
+3360,configuration space,1
+3361,confinement,1
+3362,conflict of interest,1
+3363,congenital heart defects,1
+3364,connectivity,1
+3365,connectivity analysis,1
+3366,conquest,1
+3367,consent,1
+3368,consequences of desire,1
+3369,consequences of technology,1
+3370,consistency,1
+3371,console development,1
+3372,console gaming,1
+3373,console hardware,1
+3374,consort,1
+3375,constitution,1
+3376,constitutional change,1
+3377,consulting,1
+3378,consulting interest,1
+3379,consumer choices,1
+3380,consumer confidence,1
+3381,consumer perception,1
+3382,consumer rewards,1
+3383,contemplation,1
+3384,contemporary art,1
+3385,content creation,1
+3386,content diversity,1
+3387,content focus,1
+3388,content production,1
+3389,content quality,1
+3390,context learning,1
+3391,contextual features,1
+3392,continuous-variable systems,1
+3393,contour modeling,1
+3394,contract,1
+3395,contract law,1
+3396,contract rights,1
+3397,contrastive learning,1
+3398,contributions,1
+3399,control theory,1
+3400,convention,1
+3401,conversion,1
+3402,conversion processes,1
+3403,convex loss,1
+3404,convex optimization,1
+3405,cooking method,1
+3406,cooperation,1
+3407,copyright ownership,1
+3408,copyright protection,1
+3409,corn,1
+3410,cornbread,1
+3411,coronal heating,1
+3412,coronavirus pandemic,1
+3413,coronavirus response,1
+3414,coronavirus rules,1
+3415,corporate,1
+3416,corporate accountability,1
+3417,corporate acquisition,1
+3418,corporate alliances,1
+3419,corporate challenges,1
+3420,corporate efficiency,1
+3421,corporate finance,1
+3422,corporate investment,1
+3423,corporate law,1
+3424,corporate merger,1
+3425,corporate performance,1
+3426,corporate politics,1
+3427,corporate power,1
+3428,corporate takeover,1
+3429,corporate world,1
+3430,correctional facilities,1
+3431,correspondence,1
+3432,corruption concerns,1
+3433,cosmic creation,1
+3434,cosmic dance,1
+3435,cosmic harmony,1
+3436,cosmic poetry,1
+3437,cost analysis,1
+3438,cost increases,1
+3439,cost structures,1
+3440,counterterrorism,1
+3441,country,1
+3442,court decision,1
+3443,court life,1
+3444,courtroom drama,1
+3445,covert operations,1
+3446,cozy home,1
+3447,cozy moments,1
+3448,cpap therapy,1
+3449,cr concentration,1
+3450,crafting tips,1
+3451,cream cheese,1
+3452,creaming,1
+3453,creative block,1
+3454,creative frustration,1
+3455,creative industries,1
+3456,creative inspiration,1
+3457,creative process,1
+3458,creative struggle,1
+3459,creative writing,1
+3460,creator legacy,1
+3461,creator rights,1
+3462,creature,1
+3463,crf loss,1
+3464,crime prevention,1
+3465,criminal activity,1
+3466,criminal charges,1
+3467,criminal justice,1
+3468,criminal law,1
+3469,criminal organization,1
+3470,criminal underworld,1
+3471,criminal vetting,1
+3472,critical acclaim,1
+3473,cross-cultural relationships,1
+3474,cross-platform,1
+3475,crowd intelligence,1
+3476,crowd reaction,1
+3477,cryptanalysis,1
+3478,cuisine type,1
+3479,culinary alternatives,1
+3480,culinary pairing,1
+3481,culinary technique,1
+3482,culpability,1
+3483,cult film,1
+3484,cultural attractions,1
+3485,cultural change,1
+3486,cultural contrast,1
+3487,cultural differences,1
+3488,cultural diffusion,1
+3489,cultural entrepreneurship,1
+3490,cultural factors,1
+3491,cultural impact,1
+3492,cultural imperialism,1
+3493,cultural interest,1
+3494,cultural misunderstanding,1
+3495,cultural preferences,1
+3496,cultural representation,1
+3497,cultural respect,1
+3498,cultural sensitivity,1
+3499,cultural stereotypes,1
+3500,culture clash,1
+3501,cuneiform,1
+3502,currency impact,1
+3503,currency sharing,1
+3504,curriculum reform,1
+3505,curry,1
+3506,curse prophecy,1
+3507,cursed hero,1
+3508,cursed love,1
+3509,cursed object,1
+3510,cursed video,1
+3511,curved spaces,1
+3512,customer dissatisfaction,1
+3513,customer experience,1
+3514,customer support,1
+3515,customization options,1
+3516,cyber attacks,1
+3517,cyber threats,1
+3518,cycle of life,1
+3519,cyclical change,1
+3520,cycling benefits,1
+3521,cytoskeleton,1
+3522,daily life,1
+3523,daily routine,1
+3524,damage mechanics,1
+3525,dams,1
+3526,dancer,1
+3527,dancing,1
+3528,dangerous landscape,1
+3529,dangerous secrets,1
+3530,danish cuisine,1
+3531,dare,1
+3532,dark desires,1
+3533,dark forces,1
+3534,dark humor,1
+3535,dark matter,1
+3536,darkness and mystery,1
+3537,data center optics,1
+3538,data classification,1
+3539,data collection,1
+3540,data communication,1
+3541,data encoding,1
+3542,data ethics,1
+3543,data integrity,1
+3544,data management,1
+3545,data privacy,1
+3546,data processing,1
+3547,data representation,1
+3548,data robustness,1
+3549,data scarcity,1
+3550,data segmentation,1
+3551,data storage,1
+3552,data transmission,1
+3553,dataset creation,1
+3554,dataset evaluation,1
+3555,dc universe,1
+3556,deaf community,1
+3557,death and dying,1
+3558,death planning,1
+3559,debt,1
+3560,debt default,1
+3561,debt restructuring,1
+3562,debt sustainability,1
+3563,debugging,1
+3564,decision,1
+3565,decoding,1
+3566,decoding algorithms,1
+3567,decorative art,1
+3568,defeat,1
+3569,defense attorney,1
+3570,defense mechanism,1
+3571,dementia,1
+3572,democratic institutions,1
+3573,democratic participation,1
+3574,democratic party,1
+3575,demon,1
+3576,denmark,1
+3577,dense connectivity,1
+3578,dependence,1
+3579,dependent types,1
+3580,depression era,1
+3581,desert landscape,1
+3582,deserts,1
+3583,design philosophy,1
+3584,desolation,1
+3585,desperation,1
+3586,dessert preparation,1
+3587,destruction,1
+3588,detection,1
+3589,detective conan,1
+3590,detective skills,1
+3591,detective work,1
+3592,detector shielding,1
+3593,development tools,1
+3594,device application,1
+3595,device issue,1
+3596,device malfunction,1
+3597,device management,1
+3598,devolution,1
+3599,devotion,1
+3600,diagnosis methods,1
+3601,dialogue quality,1
+3602,diaspora,1
+3603,dictionary,1
+3604,diet,1
+3605,dietary monitoring,1
+3606,difference,1
+3607,differentiable clustering,1
+3608,differential analysis,1
+3609,digital adaptation,1
+3610,digital age,1
+3611,digital cinema,1
+3612,digital content,1
+3613,digital donations,1
+3614,digital downloads,1
+3615,digital entertainment,1
+3616,digital forensics,1
+3617,digital freedom,1
+3618,digital lifestyle,1
+3619,digital love,1
+3620,digital media,1
+3621,digital music market,1
+3622,digital receipts,1
+3623,digital security,1
+3624,digital television,1
+3625,digital transformation,1
+3626,digital video recorder,1
+3627,digital watermarking,1
+3628,dimension travel,1
+3629,dining experience,1
+3630,director interview,1
+3631,directorial excellence,1
+3632,directorial style,1
+3633,directors,1
+3634,directory synchronization,1
+3635,disability access,1
+3636,disability support,1
+3637,disaster incident,1
+3638,disaster management,1
+3639,disbandment,1
+3640,disciplinary action,1
+3641,discipline,1
+3642,disease cure,1
+3643,disease detection,1
+3644,disease impact,1
+3645,disguise,1
+3646,disorientation,1
+3647,display setup,1
+3648,dissent,1
+3649,distinguished individuals,1
+3650,distributed systems,1
+3651,distribution,1
+3652,diversification,1
+3653,diversity and inclusion,1
+3654,diversity in music,1
+3655,diversity in politics,1
+3656,divine guidance,1
+3657,divine justice,1
+3658,divine origin,1
+3659,divine presence,1
+3660,divine wrath,1
+3661,dj,1
+3662,doctrine,1
+3663,document discovery,1
+3664,document disposal,1
+3665,document identification,1
+3666,document shredding,1
+3667,dogecoin,1
+3668,domain join process,1
+3669,domestic abuse,1
+3670,domestic conflict,1
+3671,domestic violence,1
+3672,domestic vs international rugby,1
+3673,donation,1
+3674,doping case,1
+3675,double life,1
+3676,downfall,1
+3677,dragalia lost,1
+3678,dragon training,1
+3679,drama storyline,1
+3680,dream vision,1
+3681,drinking,1
+3682,drive,1
+3683,driving regulations,1
+3684,drm technology,1
+3685,drones,1
+3686,drug interactions,1
+3687,drug metabolism,1
+3688,drug regulations,1
+3689,drug trade,1
+3690,drugs,1
+3691,durability,1
+3692,dust,1
+3693,dutch national team,1
+3694,dutch settlement,1
+3695,dvr service,1
+3696,dynamics,1
+3697,dyslexia,1
+3698,dystopian future,1
+3699,dystopian society,1
+3700,e-commerce growth,1
+3701,earth observation,1
+3702,earthquake analysis,1
+3703,ebola crisis,1
+3704,eco-terrorist,1
+3705,ecological theology,1
+3706,econometrics,1
+3707,economic cooperation,1
+3708,economic debt,1
+3709,economic deficit,1
+3710,economic dependency,1
+3711,economic design,1
+3712,economic loss,1
+3713,economic measures,1
+3714,economic prosperity,1
+3715,economic recession,1
+3716,economic slowdown,1
+3717,economic stimulus,1
+3718,economic trade,1
+3719,economic uncertainty,1
+3720,economics major,1
+3721,economies of scale,1
+3722,ecosystem balance,1
+3723,eczema flare up,1
+3724,eczema treatment,1
+3725,editing,1
+3726,education anxiety,1
+3727,education challenges,1
+3728,educational methods,1
+3729,educational technique,1
+3730,efficiency,1
+3731,ego,1
+3732,elamite language,1
+3733,election controversy,1
+3734,election implications,1
+3735,election law,1
+3736,election results,1
+3737,electoral commission,1
+3738,electoral fraud,1
+3739,electoral strategy,1
+3740,electric power,1
+3741,electrical engineering,1
+3742,electrical load,1
+3743,electro-elastic coupling,1
+3744,electrocardiogram,1
+3745,electromagnetic launchers,1
+3746,electromagnetism,1
+3747,electromechanical devices,1
+3748,electron interactions,1
+3749,electronic dance music decline,1
+3750,electronic structure,1
+3751,elegance,1
+3752,elemental attacks,1
+3753,elemental damage,1
+3754,elemental powers,1
+3755,elite culture,1
+3756,email marketing,1
+3757,email regulation,1
+3758,email security,1
+3759,embrace,1
+3760,emergency management,1
+3761,emergency services,1
+3762,emissions reduction,1
+3763,emotional atmosphere,1
+3764,emotional beauty,1
+3765,emotional change,1
+3766,emotional decision,1
+3767,emotional detachment,1
+3768,emotional disconnection,1
+3769,emotional distance,1
+3770,emotional experience,1
+3771,emotional film,1
+3772,emotional guidance,1
+3773,emotional health,1
+3774,emotional impact,1
+3775,emotional insecurity,1
+3776,emotional intensity,1
+3777,emotional loneliness,1
+3778,emotional manipulation,1
+3779,emotional recovery,1
+3780,emotional resilience,1
+3781,emotional sorrow,1
+3782,emotional story,1
+3783,empathy development,1
+3784,empirical evaluation,1
+3785,employee benefits,1
+3786,employee compensation,1
+3787,employment concerns,1
+3788,employment consequences,1
+3789,employment ethics,1
+3790,employment perception,1
+3791,employment statistics,1
+3792,empress consort,1
+3793,encounters,1
+3794,encouragement,1
+3795,encryption algorithms,1
+3796,end of journey,1
+3797,energy dependency,1
+3798,energy levels,1
+3799,energy management,1
+3800,energy methods,1
+3801,energy optimization,1
+3802,energy output,1
+3803,energy prices,1
+3804,energy sector,1
+3805,energy source,1
+3806,energy stocks,1
+3807,engagement,1
+3808,england team,1
+3809,english expansion,1
+3810,english history,1
+3811,enhancement techniques,1
+3812,enjoyment,1
+3813,entanglement measures,1
+3814,enterprise services,1
+3815,entertainment career,1
+3816,entertainment value,1
+3817,environment design,1
+3818,environmental activism,1
+3819,environmental change,1
+3820,environmental conflict,1
+3821,environmental crisis,1
+3822,environmental disaster,1
+3823,environmental management,1
+3824,environmental message,1
+3825,environmental monitoring,1
+3826,environmental planning,1
+3827,environmental policy,1
+3828,environmental practices,1
+3829,environmental regulation,1
+3830,environmental science,1
+3831,environmental tactics,1
+3832,environmental themes,1
+3833,epic,1
+3834,epidemic prevention,1
+3835,epidemiology,1
+3836,equation of motion,1
+3837,equilibrium states,1
+3838,equipment adjustment,1
+3839,equipment setup,1
+3840,equipment usability,1
+3841,equitable distribution,1
+3842,equity,1
+3843,eroticism,1
+3844,error rate analysis,1
+3845,error resilience,1
+3846,error structures,1
+3847,escape attempt,1
+3848,esper powers,1
+3849,estate management,1
+3850,etching,1
+3851,eternal life,1
+3852,ethical challenges,1
+3853,ethical considerations,1
+3854,ethical investing,1
+3855,ethical values,1
+3856,ethnic minorities,1
+3857,ethnic minority barriers,1
+3858,etiology,1
+3859,eu finance,1
+3860,eu governance,1
+3861,eu politics,1
+3862,eu relations,1
+3863,eu uncertainty,1
+3864,euro,1
+3865,eurovision event,1
+3866,eurozone economy,1
+3867,evaluation criteria,1
+3868,event access,1
+3869,event production,1
+3870,event security,1
+3871,event success,1
+3872,everyday heroes,1
+3873,evil force,1
+3874,evolution,1
+3875,ex relationship,1
+3876,ex-soldier,1
+3877,excavation,1
+3878,exclusive games,1
+3879,executions,1
+3880,executive career,1
+3881,executive changes,1
+3882,executive responsibility,1
+3883,executive roles,1
+3884,exercise,1
+3885,existential angst,1
+3886,existential reflection,1
+3887,existential threat,1
+3888,exoneration campaign,1
+3889,exosystems,1
+3890,expatriate life,1
+3891,expectations,1
+3892,expenses misuse,1
+3893,experiment,1
+3894,experimental methods,1
+3895,expert annotations,1
+3896,export sector,1
+3897,expressionism,1
+3898,external fields,1
+3899,extracurricular,1
+3900,extreme sports,1
+3901,facial analysis,1
+3902,facial recognition,1
+3903,failover,1
+3904,failure,1
+3905,fair play,1
+3906,fairness,1
+3907,false hope,1
+3908,family and love,1
+3909,family background,1
+3910,family duty,1
+3911,family entertainment,1
+3912,family heritage,1
+3913,family issues,1
+3914,family lineage,1
+3915,family living,1
+3916,family responsibility,1
+3917,family saga,1
+3918,family traditions,1
+3919,family values,1
+3920,family warmth,1
+3921,fan anticipation,1
+3922,fan experience,1
+3923,fan interaction,1
+3924,fantasy battle,1
+3925,fantasy elements,1
+3926,fantasy film,1
+3927,fantasy genre,1
+3928,fantasy reality,1
+3929,fantasy vs reality,1
+3930,fashion trends,1
+3931,fast fashion,1
+3932,fast fourier transform,1
+3933,fate and nature,1
+3934,father figure,1
+3935,fatherhood,1
+3936,fear of failure,1
+3937,fear of rejection,1
+3938,feature propagation,1
+3939,feature representation,1
+3940,feature selection,1
+3941,features,1
+3942,federal communications commission,1
+3943,federal style,1
+3944,feedback,1
+3945,feeding,1
+3946,feel good,1
+3947,female band,1
+3948,female friendship,1
+3949,feminine struggle,1
+3950,femininity,1
+3951,fers,1
+3952,festival management,1
+3953,festive season,1
+3954,festivity,1
+3955,few shot learning,1
+3956,fft application,1
+3957,fictional botanist,1
+3958,fictional narrative,1
+3959,field hockey,1
+3960,fight against evil,1
+3961,fighting,1
+3962,file sharing,1
+3963,film and television,1
+3964,film commentary,1
+3965,film debut,1
+3966,film directing,1
+3967,film distribution,1
+3968,film effects,1
+3969,film history,1
+3970,film industry innovation,1
+3971,film nominations,1
+3972,film performance,1
+3973,film revenue,1
+3974,film score,1
+3975,film scoring,1
+3976,filmmaker,1
+3977,filmmaker support,1
+3978,filtering,1
+3979,filtering techniques,1
+3980,financial aid,1
+3981,financial assistance,1
+3982,financial compensation,1
+3983,financial constraints,1
+3984,financial decision,1
+3985,financial education,1
+3986,financial hardship,1
+3987,financial health,1
+3988,financial impact,1
+3989,financial institutions,1
+3990,financial instruments,1
+3991,financial investigation,1
+3992,financial manipulation,1
+3993,financial mismanagement,1
+3994,financial planning,1
+3995,financial pressure,1
+3996,financial recovery,1
+3997,financial report,1
+3998,financial stability,1
+3999,financial support,1
+4000,financial transaction,1
+4001,fingerprinting,1
+4002,fingerprinting codes,1
+4003,finite element method,1
+4004,finite resources,1
+4005,finnish cuisine,1
+4006,fire disaster,1
+4007,fire warmth,1
+4008,firefighting,1
+4009,first love,1
+4010,fiscal discipline,1
+4011,fiscal management,1
+4012,fiscal responsibility,1
+4013,fishing,1
+4014,fitness technology,1
+4015,flash family,1
+4016,flashbacks,1
+4017,flavor profile,1
+4018,flexi-grid systems,1
+4019,flexibility,1
+4020,flight reductions,1
+4021,flood,1
+4022,flood prevention,1
+4023,flooding,1
+4024,flow behavior,1
+4025,flow optimization,1
+4026,focus techniques,1
+4027,folk,1
+4028,folklore,1
+4029,food ethics,1
+4030,food intolerance,1
+4031,food pairing,1
+4032,food preservation,1
+4033,food quality,1
+4034,food security,1
+4035,food technology,1
+4036,foot and mouth disease,1
+4037,football career,1
+4038,football championship,1
+4039,football league,1
+4040,force,1
+4041,force interaction,1
+4042,force measurement,1
+4043,foreign culture,1
+4044,foreign exchange,1
+4045,foreign exchange trading,1
+4046,foreign experience,1
+4047,foreign relations,1
+4048,forest,1
+4049,formal specification,1
+4050,format refresh,1
+4051,former prime minister,1
+4052,former slaves,1
+4053,fossil discovery,1
+4054,fossils,1
+4055,fpga implementation,1
+4056,fractal analysis,1
+4057,framework development,1
+4058,france,1
+4059,franchise,1
+4060,franchise comparison,1
+4061,franchise continuation,1
+4062,frangipane,1
+4063,freedom and justice,1
+4064,freedom struggle,1
+4065,french cinema,1
+4066,french cuisine,1
+4067,friendship challenges,1
+4068,friendship concerns,1
+4069,friendship conflict,1
+4070,frost,1
+4071,fruit recipe,1
+4072,fuel efficiency,1
+4073,fuel subsidy,1
+4074,fuel taxation,1
+4075,functional analysis,1
+4076,functional programming,1
+4077,funding access,1
+4078,funding allocation,1
+4079,funk,1
+4080,furniture,1
+4081,future anxiety,1
+4082,future destruction,1
+4083,future opportunities,1
+4084,future plans,1
+4085,future uncertainty,1
+4086,future vision,1
+4087,futures contract,1
+4088,futurism,1
+4089,fuzzy clustering,1
+4090,galactic war,1
+4091,galaxy formation,1
+4092,galois representations,1
+4093,game balance,1
+4094,game class,1
+4095,game criticism,1
+4096,game day,1
+4097,game exclusivity,1
+4098,game glitch,1
+4099,game history,1
+4100,game repetition,1
+4101,game reviews,1
+4102,game updates,1
+4103,game-based learning,1
+4104,gameplay,1
+4105,gameplay experience,1
+4106,gameplay improvement,1
+4107,gameplay issues,1
+4108,gaming difficulty,1
+4109,gaming experience,1
+4110,gaming technology,1
+4111,gaming trends,1
+4112,gangster life,1
+4113,gangster themes,1
+4114,garden,1
+4115,garnish technique,1
+4116,gastrointestinal disease,1
+4117,gastrointestinal issues,1
+4118,gear shifting,1
+4119,gender attraction,1
+4120,gender bias,1
+4121,gender diversity,1
+4122,gender dynamics,1
+4123,gender identity,1
+4124,gender portrayal,1
+4125,gender relations,1
+4126,gender spectrum,1
+4127,genealogy,1
+4128,generating functions,1
+4129,generational differences,1
+4130,genetic condition,1
+4131,genetic disorders,1
+4132,genetic engineering,1
+4133,genetic factors,1
+4134,genetic modification,1
+4135,genetic mutations,1
+4136,genetic testing,1
+4137,genetics,1
+4138,genomics,1
+4139,genre blend,1
+4140,genre characteristics,1
+4141,genre competition,1
+4142,genre conventions,1
+4143,genre scenes,1
+4144,geometry optimization,1
+4145,geophysics,1
+4146,geopolitical conflicts,1
+4147,geopolitical risk,1
+4148,georgia,1
+4149,georgian politics,1
+4150,german army,1
+4151,german culture,1
+4152,germany,1
+4153,gerontology,1
+4154,ghosts and spirits,1
+4155,giant,1
+4156,gift sales,1
+4157,glamour,1
+4158,global citizenship,1
+4159,global demand,1
+4160,goal alignment,1
+4161,goal celebration,1
+4162,goals,1
+4163,good vs evil,1
+4164,gothic,1
+4165,gothic atmosphere,1
+4166,gourmet,1
+4167,governance structure,1
+4168,government contracts,1
+4169,government coordination,1
+4170,government cover-up,1
+4171,government critique,1
+4172,government deficit,1
+4173,government failure,1
+4174,government intervention,1
+4175,government measures,1
+4176,government oppression,1
+4177,government program,1
+4178,government relations,1
+4179,government relief,1
+4180,government restoration,1
+4181,government role,1
+4182,government stimulus,1
+4183,government struggle,1
+4184,government subsidy,1
+4185,government surveillance,1
+4186,graded rings,1
+4187,gradient approximation,1
+4188,graduation anxiety,1
+4189,grains,1
+4190,grandeur,1
+4191,graph cut algorithm,1
+4192,graph optimization,1
+4193,graph partitioning,1
+4194,graphic novel adaptation,1
+4195,graphics and sound,1
+4196,greece,1
+4197,greek cuisine,1
+4198,greek setting,1
+4199,green space,1
+4200,green's function,1
+4201,grill,1
+4202,grilled chicken,1
+4203,group action,1
+4204,group journey,1
+4205,group resistance,1
+4206,group work,1
+4207,growth and change,1
+4208,guidelines,1
+4209,guitar practice,1
+4210,gumbo ingredients,1
+4211,gunpowder plot,1
+4212,habit formation,1
+4213,habitat and distribution,1
+4214,haggling,1
+4215,hair,1
+4216,harassment,1
+4217,hard work,1
+4218,hardware compatibility,1
+4219,hardware development,1
+4220,hardware recommendations,1
+4221,harlem renaissance,1
+4222,harmonic analysis,1
+4223,hash functions,1
+4224,hate crimes,1
+4225,haunting music,1
+4226,hawaii,1
+4227,hd technology,1
+4228,healing process,1
+4229,healing relationship,1
+4230,health advice,1
+4231,health analysis,1
+4232,health anxiety,1
+4233,health beliefs,1
+4234,health care,1
+4235,health consequences,1
+4236,health factors,1
+4237,health fear,1
+4238,health management,1
+4239,health risks,1
+4240,health safety,1
+4241,healthcare challenges,1
+4242,healthcare strategies,1
+4243,healthy eating,1
+4244,healthy food,1
+4245,healthy meal,1
+4246,heavy metal,1
+4247,hebrew university,1
+4248,height concerns,1
+4249,height insecurity,1
+4250,heist comedy,1
+4251,hemolysis,1
+4252,herb seasoning,1
+4253,herbs and spices,1
+4254,heteroskedasticity,1
+4255,hidden secrets,1
+4256,hidden truths,1
+4257,hierarchical models,1
+4258,hierarchical structure,1
+4259,hierarchy,1
+4260,high availability,1
+4261,high dimensional data,1
+4262,high resolution,1
+4263,high resolution audio,1
+4264,high street,1
+4265,hiking,1
+4266,hippocampus,1
+4267,hippocampus segmentation,1
+4268,historic setting,1
+4269,historic sites,1
+4270,historical architecture,1
+4271,historical artifacts,1
+4272,historical commentary,1
+4273,historical controversy,1
+4274,historical development,1
+4275,historical epic,1
+4276,historical film,1
+4277,historical formula,1
+4278,historical institutions,1
+4279,historical movement,1
+4280,historical process,1
+4281,historical secrets,1
+4282,historical significance,1
+4283,historical terms,1
+4284,historical warfare,1
+4285,hiv,1
+4286,hiv foundation,1
+4287,hockey leagues,1
+4288,holiday food,1
+4289,holiday joy,1
+4290,holiday theme,1
+4291,holiday traditions,1
+4292,holocaust survival,1
+4293,home decor,1
+4294,home ownership,1
+4295,homotopy,1
+4296,homotopy functions,1
+4297,honey,1
+4298,honor and power,1
+4299,honorific order,1
+4300,honoring legacy,1
+4301,hope and despair,1
+4302,hope and struggle,1
+4303,hormonal changes,1
+4304,horse breeding,1
+4305,horse racing,1
+4306,hospital infections,1
+4307,hostage crisis,1
+4308,hot hand fallacy,1
+4309,housing,1
+4310,housing bubble,1
+4311,housing conflict,1
+4312,housing instability,1
+4313,housing prices,1
+4314,housing supply,1
+4315,human conflict,1
+4316,human drama,1
+4317,human endeavor,1
+4318,human evolution,1
+4319,human expertise,1
+4320,human ingenuity,1
+4321,human suffering,1
+4322,human survival,1
+4323,human tragedy,1
+4324,human transformation,1
+4325,human trauma,1
+4326,humanitarian crisis,1
+4327,humanitarianism,1
+4328,humanity's future,1
+4329,humility,1
+4330,humor effectiveness,1
+4331,hunt,1
+4332,hydrocarbon exploration,1
+4333,hygiene,1
+4334,hypocrisy,1
+4335,iberian peninsula,1
+4336,iconic musician,1
+4337,iconic performers,1
+4338,iconic songs,1
+4339,identity conflict,1
+4340,identity confusion,1
+4341,identity politics,1
+4342,ideological differences,1
+4343,ignorance,1
+4344,illegal drugs,1
+4345,illegal immigration,1
+4346,illegal trafficking,1
+4347,image,1
+4348,image adaptation,1
+4349,image denoising,1
+4350,image editing,1
+4351,image inpainting,1
+4352,image parsing,1
+4353,image registration,1
+4354,imaginary play,1
+4355,imaging technology,1
+4356,immigration criticism,1
+4357,immigration policy,1
+4358,immunity,1
+4359,imperial court,1
+4360,imperial family,1
+4361,import controls,1
+4362,imports,1
+4363,imprisonment,1
+4364,impulsive behavior,1
+4365,impurity model,1
+4366,in-building solutions,1
+4367,incarceration,1
+4368,inclusion,1
+4369,independence movement,1
+4370,independent filmmakers,1
+4371,independent filmmaking,1
+4372,independent labels,1
+4373,independent music,1
+4374,indian army,1
+4375,indian history,1
+4376,indian wars,1
+4377,indie film,1
+4378,indie rock,1
+4379,indifference,1
+4380,indigenous culture,1
+4381,indigenous rights,1
+4382,individual courage,1
+4383,individual freedom,1
+4384,indonesian cuisine,1
+4385,industrial,1
+4386,industrial area,1
+4387,industrial automation,1
+4388,industrial labor,1
+4389,industrial maintenance,1
+4390,industrial monitoring,1
+4391,industrial revolution,1
+4392,industrialization,1
+4393,industry 4.0,1
+4394,industry adaptation,1
+4395,industry collaboration,1
+4396,industry consolidation,1
+4397,industry consulting,1
+4398,industry diversity,1
+4399,industry equity,1
+4400,industry influence,1
+4401,industry recognition,1
+4402,industry recovery,1
+4403,industry revitalization,1
+4404,infant behavior,1
+4405,infant development,1
+4406,infant sleep,1
+4407,infidelity,1
+4408,infiltration,1
+4409,inflation concerns,1
+4410,inflation impact,1
+4411,influencers,1
+4412,information security,1
+4413,infrastructure collapse,1
+4414,ingredient preparation,1
+4415,injury prevention,1
+4416,injury recovery,1
+4417,injury replacement,1
+4418,inner beauty,1
+4419,inner conflict,1
+4420,inquiry delay,1
+4421,insect inspired design,1
+4422,institution,1
+4423,institutional investors,1
+4424,insurance,1
+4425,integrable systems,1
+4426,intensity correction,1
+4427,intensity inhomogeneity,1
+4428,interaction,1
+4429,interactive installations,1
+4430,interactive media,1
+4431,interactive systems,1
+4432,interdisciplinary research,1
+4433,interference,1
+4434,intergalactic conflict,1
+4435,international agreements,1
+4436,international artists,1
+4437,international cinema,1
+4438,international collaboration,1
+4439,international contributions,1
+4440,international events,1
+4441,international exhibitions,1
+4442,international funding,1
+4443,international operations,1
+4444,international rivalry,1
+4445,international sales,1
+4446,international security,1
+4447,international support,1
+4448,international terrorism,1
+4449,international tour,1
+4450,internet affordability,1
+4451,internet connection,1
+4452,internet donations,1
+4453,internet law,1
+4454,internet meme,1
+4455,internet of things,1
+4456,internet security,1
+4457,internet service providers,1
+4458,internet technology,1
+4459,interpersonal conflict,1
+4460,interstellar communication,1
+4461,interstellar cooperation,1
+4462,interstellar diplomacy,1
+4463,intestine disease,1
+4464,intestines,1
+4465,intoxication,1
+4466,intrusion,1
+4467,intuition,1
+4468,inventory management,1
+4469,investigation flaws,1
+4470,investing,1
+4471,investor behavior,1
+4472,ipod,1
+4473,iranian society,1
+4474,irish culture,1
+4475,irish language,1
+4476,irregular sampling,1
+4477,islam,1
+4478,israel,1
+4479,italian heritage,1
+4480,italian politics,1
+4481,item infusion,1
+4482,iterative algorithms,1
+4483,iterative refinement,1
+4484,iterative solvers,1
+4485,jalapeno,1
+4486,japanese american,1
+4487,jesuit,1
+4488,jewish studies,1
+4489,job market,1
+4490,job prospects,1
+4491,job security,1
+4492,job transition,1
+4493,jobs,1
+4494,john peel,1
+4495,jomon culture,1
+4496,judicial review,1
+4497,judiciary,1
+4498,judo,1
+4499,justice and forgiveness,1
+4500,justice league,1
+4501,juvenile delinquency,1
+4502,juventus,1
+4503,kenya,1
+4504,kernelization,1
+4505,kidnapping,1
+4506,kids,1
+4507,kinetic art,1
+4508,king,1
+4509,kingdom revival,1
+4510,kneading dough,1
+4511,knight,1
+4512,knowledge base,1
+4513,kondo effect,1
+4514,korean history,1
+4515,krasnodar,1
+4516,label,1
+4517,label noise,1
+4518,labor economics,1
+4519,labor movement,1
+4520,labor relations,1
+4521,labor strike,1
+4522,labor supply,1
+4523,labour party,1
+4524,lack of confidence,1
+4525,lament,1
+4526,land expropriation,1
+4527,land ownership,1
+4528,land use,1
+4529,landscaping,1
+4530,language barrier,1
+4531,language comprehension,1
+4532,language teaching,1
+4533,language translation,1
+4534,laptop battery,1
+4535,laptop selection,1
+4536,laptop sleep issue,1
+4537,latency,1
+4538,latin,1
+4539,latin culture,1
+4540,latke preparation,1
+4541,latkes,1
+4542,law firm management,1
+4543,lawyer,1
+4544,leadership accountability,1
+4545,leadership and governance,1
+4546,leadership failure,1
+4547,leadership potential,1
+4548,league history,1
+4549,league standings,1
+4550,leagues,1
+4551,learning differences,1
+4552,legal,1
+4553,legal accountability,1
+4554,legal advocacy,1
+4555,legal case,1
+4556,legal certainty,1
+4557,legal compliance,1
+4558,legal delay,1
+4559,legal duty,1
+4560,legal education,1
+4561,legal guidance,1
+4562,legal guidelines,1
+4563,legal options,1
+4564,legal penalties,1
+4565,legal policy,1
+4566,legal position,1
+4567,legal practice,1
+4568,legal process,1
+4569,legal punishment,1
+4570,legal scholarship,1
+4571,legal standards,1
+4572,legal system,1
+4573,lesion detection,1
+4574,lessons,1
+4575,lexicography,1
+4576,lgbtq rights,1
+4577,lgbtq+ rights,1
+4578,liberal democrats,1
+4579,liberation,1
+4580,life and mortality,1
+4581,life experience,1
+4582,life lessons,1
+4583,life mysteries,1
+4584,life path,1
+4585,life planning,1
+4586,life priorities,1
+4587,life regrets,1
+4588,life satisfaction,1
+4589,life struggles,1
+4590,light behavior,1
+4591,light concentration,1
+4592,light polarization,1
+4593,light propagation,1
+4594,lighting,1
+4595,limbo,1
+4596,limited supervision,1
+4597,line of succession,1
+4598,linear algebra,1
+4599,linear programming,1
+4600,listening skills,1
+4601,literary career,1
+4602,literary devices,1
+4603,literary fiction,1
+4604,lithuanian,1
+4605,litigation,1
+4606,live music recovery,1
+4607,live performances,1
+4608,liver cancer,1
+4609,livestock protection,1
+4610,local economy,1
+4611,localization,1
+4612,location spoofing,1
+4613,logistical challenges,1
+4614,long distance relationships,1
+4615,long term,1
+4616,loss function design,1
+4617,loss of control,1
+4618,loss of purpose,1
+4619,loss of romance,1
+4620,lost souls,1
+4621,louisiana cuisine,1
+4622,love and conflict,1
+4623,love and peace,1
+4624,love and relationships,1
+4625,love and sacrifice,1
+4626,love and trust,1
+4627,love poetry,1
+4628,low interest rates,1
+4629,luck,1
+4630,lunar geology,1
+4631,lung cancer diagnosis,1
+4632,lung ct,1
+4633,lung disease,1
+4634,lust,1
+4635,luxury cars,1
+4636,luxury travel,1
+4637,m-estimation,1
+4638,machine consciousness,1
+4639,machine learning applications,1
+4640,machine translation,1
+4641,mafia,1
+4642,magic grimoires,1
+4643,magical community,1
+4644,magical journey,1
+4645,magnetic structures,1
+4646,majority rule,1
+4647,malabsorption,1
+4648,malaysian cuisine,1
+4649,male friendship,1
+4650,malware risk,1
+4651,management reforms,1
+4652,management style,1
+4653,manager interest,1
+4654,manager performance,1
+4655,manager search,1
+4656,managerial disputes,1
+4657,manga adaptation,1
+4658,manga anime,1
+4659,mango,1
+4660,manifestation,1
+4661,manor house,1
+4662,manufacturing slowdown,1
+4663,manuscript,1
+4664,maps,1
+4665,marginalization,1
+4666,marginalized communities,1
+4667,marine biology,1
+4668,maritime trade,1
+4669,market conditions,1
+4670,market consolidation,1
+4671,market correction,1
+4672,market demand,1
+4673,market diversification,1
+4674,market innovation,1
+4675,market monopoly,1
+4676,market research,1
+4677,market share,1
+4678,market stability,1
+4679,market uncertainty,1
+4680,market volatility,1
+4681,marketing,1
+4682,marketing strategies,1
+4683,marksman,1
+4684,martial arts training,1
+4685,marvel,1
+4686,marvel cinema,1
+4687,marvel comics,1
+4688,mascot significance,1
+4689,mask comfort,1
+4690,massage experience,1
+4691,match outcome,1
+4692,match report,1
+4693,material characterization,1
+4694,material deformation,1
+4695,material screening,1
+4696,material stability,1
+4697,materialism vs. human connections,1
+4698,math challenges,1
+4699,mathematical framework,1
+4700,mathematical physics,1
+4701,mathematics difficulty,1
+4702,mathematics research,1
+4703,mature themes,1
+4704,maturity,1
+4705,maturity assessment,1
+4706,maximal abelian subalgebra,1
+4707,mayan civilization,1
+4708,mayor,1
+4709,mcmc algorithm,1
+4710,meadow,1
+4711,meal sharing,1
+4712,meaning,1
+4713,measurement sensitivity,1
+4714,mechanical analysis,1
+4715,mechanics,1
+4716,medal of honor,1
+4717,media analysis,1
+4718,media broadcasting,1
+4719,media censorship,1
+4720,media coverage,1
+4721,media ethics,1
+4722,media freedom,1
+4723,media impact,1
+4724,media investigation,1
+4725,media landscape,1
+4726,media reporting,1
+4727,media rights,1
+4728,media technology,1
+4729,media transition,1
+4730,medical advice,1
+4731,medical analysis,1
+4732,medical concern,1
+4733,medical image segmentation,1
+4734,medical prevention,1
+4735,medical testing,1
+4736,medieval era,1
+4737,medieval fantasy,1
+4738,medieval history,1
+4739,medieval lore,1
+4740,medvedev,1
+4741,membrane composition,1
+4742,memoirs,1
+4743,memory issues,1
+4744,memory loss,1
+4745,mental decline,1
+4746,mental health advocacy,1
+4747,mental health care,1
+4748,mental health support,1
+4749,mental struggle,1
+4750,mentor,1
+4751,merger failure,1
+4752,merger negotiations,1
+4753,mergers and acquisitions,1
+4754,meringue,1
+4755,mesoamerican studies,1
+4756,message passing,1
+4757,metabolic disorder,1
+4758,metadata,1
+4759,method calls,1
+4760,methodology,1
+4761,methodology analysis,1
+4762,metric optimization,1
+4763,mexico,1
+4764,mhd modeling,1
+4765,mhd simulations,1
+4766,micro-robotics,1
+4767,microactuators,1
+4768,microelectronics,1
+4769,microprocessors,1
+4770,microscopy,1
+4771,microscopy analysis,1
+4772,microscopy imaging,1
+4773,microtransactions,1
+4774,midfielder,1
+4775,military academy,1
+4776,military career,1
+4777,military collaboration,1
+4778,military facilities,1
+4779,military intelligence,1
+4780,military leader,1
+4781,military strategy,1
+4782,military tactics,1
+4783,mimo channels,1
+4784,mimo communication,1
+4785,mimo systems,1
+4786,mind control,1
+4787,mindset,1
+4788,minecraft,1
+4789,miniature sculpting,1
+4790,minimalism,1
+4791,minor league hockey,1
+4792,miracle,1
+4793,misinformation,1
+4794,miss,1
+4795,missing data handling,1
+4796,missing person,1
+4797,mit blackjack team,1
+4798,mma,1
+4799,mobile apps,1
+4800,mobile billing,1
+4801,mobile carrier,1
+4802,mobile commerce,1
+4803,mobile computing,1
+4804,mobility,1
+4805,mod community,1
+4806,modding,1
+4807,mode conversion,1
+4808,model accuracy,1
+4809,model analysis,1
+4810,model compression,1
+4811,model customization,1
+4812,model diagnostics,1
+4813,model refinement,1
+4814,model variance,1
+4815,modeling interactions,1
+4816,moderation,1
+4817,moderation issues,1
+4818,modern age,1
+4819,modern life,1
+4820,modernism,1
+4821,modular representation theory,1
+4822,modulation formats,1
+4823,modulation schemes,1
+4824,modulation techniques,1
+4825,molecular simulations,1
+4826,molecular transport,1
+4827,moment,1
+4828,monarch return,1
+4829,monarchy restoration,1
+4830,monster combat,1
+4831,monster defeat,1
+4832,monster hunter,1
+4833,monster hunting,1
+4834,monster interaction,1
+4835,monster movie,1
+4836,monster weaknesses,1
+4837,mood,1
+4838,moon surface features,1
+4839,moral ambiguity,1
+4840,moral complexity,1
+4841,moral integrity,1
+4842,moral responsibility,1
+4843,moral struggle,1
+4844,moral values,1
+4845,moral virtue,1
+4846,morals,1
+4847,motorcycle riding,1
+4848,mountain climbing,1
+4849,mountaineering,1
+4850,mountains,1
+4851,mousse,1
+4852,movie analysis,1
+4853,movie critique,1
+4854,movie genres,1
+4855,movie nominations,1
+4856,movie plot,1
+4857,movie production,1
+4858,movie soundtrack,1
+4859,movie success,1
+4860,multi modal fusion,1
+4861,multi modal processing,1
+4862,multicultural,1
+4863,multimodal integration,1
+4864,multiplayer,1
+4865,multiplayer feature,1
+4866,multiplayer gameplay,1
+4867,multiple sclerosis,1
+4868,multiplexing techniques,1
+4869,murder investigation,1
+4870,museum decline,1
+4871,museum exhibit,1
+4872,museum interest,1
+4873,museum visits,1
+4874,music advocacy,1
+4875,music and reality,1
+4876,music biography,1
+4877,music decline,1
+4878,music education,1
+4879,music event,1
+4880,music festival,1
+4881,music format,1
+4882,music genres,1
+4883,music history,1
+4884,music industry crisis,1
+4885,music industry regulation,1
+4886,music industry stagnation,1
+4887,music learning,1
+4888,music royalties,1
+4889,music sales,1
+4890,music service,1
+4891,music streaming,1
+4892,musical comedy,1
+4893,musical drama,1
+4894,musical performance,1
+4895,mutation,1
+4896,mythical origin,1
+4897,mythical world,1
+4898,nanomaterials,1
+4899,nanophotonic circuits,1
+4900,nanophotonic integration,1
+4901,nanoscale materials,1
+4902,nanotechnology,1
+4903,naptime routine,1
+4904,narrative analysis,1
+4905,narrative comparison,1
+4906,narrative confusion,1
+4907,narrative criticism,1
+4908,narrative progression,1
+4909,narrative storytelling,1
+4910,nashville,1
+4911,nation building,1
+4912,national anthem,1
+4913,national awards,1
+4914,national historic site,1
+4915,national holiday,1
+4916,national parks,1
+4917,national pride,1
+4918,national resistance,1
+4919,national roads,1
+4920,national team,1
+4921,native american culture,1
+4922,native american heritage,1
+4923,natural beauty,1
+4924,natural data,1
+4925,natural features,1
+4926,natural gas,1
+4927,natural language,1
+4928,natural remedies,1
+4929,natural reserve,1
+4930,natural sounds,1
+4931,nature conservation,1
+4932,nature exploration,1
+4933,nature imagery,1
+4934,nature metaphor,1
+4935,nature poetry,1
+4936,nature transformation,1
+4937,nature valley,1
+4938,navajo cuisine,1
+4939,naval adventure,1
+4940,naval operations,1
+4941,navigation,1
+4942,navy,1
+4943,nazi regime,1
+4944,nba analysis,1
+4945,near east,1
+4946,neo nazi,1
+4947,nervousness,1
+4948,net neutrality,1
+4949,netherlands,1
+4950,network design,1
+4951,network hardware,1
+4952,network marketing,1
+4953,network modeling,1
+4954,network models,1
+4955,network protocols,1
+4956,network resources,1
+4957,network security,1
+4958,network structure,1
+4959,network theory,1
+4960,network transmission,1
+4961,neural computation,1
+4962,neural decoding,1
+4963,neurodegenerative diseases,1
+4964,neuropsychology,1
+4965,neutrino decay,1
+4966,neutrino detection,1
+4967,neutrino experiment,1
+4968,new car deal,1
+4969,new culture,1
+4970,new experiences,1
+4971,new ownership,1
+4972,new user,1
+4973,new york city,1
+4974,new zealand,1
+4975,newborn,1
+4976,nigeria,1
+4977,night creatures,1
+4978,night music,1
+4979,nightclub,1
+4980,nightfall,1
+4981,nightlife,1
+4982,ninja abilities,1
+4983,nintendo,1
+4984,nobility,1
+4985,noble family,1
+4986,noble lineage,1
+4987,noise handling,1
+4988,noisy data,1
+4989,nomination outcomes,1
+4990,non equilibrium systems,1
+4991,noncommutative geometry,1
+4992,nonlinear cavities,1
+4993,nonlinear effects,1
+4994,nonlinear systems,1
+4995,nonparametric distributions,1
+4996,nonparametric models,1
+4997,nonparametric priors,1
+4998,nonparametric shape priors,1
+4999,normalization,1
+5000,norms and behavior,1
+5001,northern woods,1
+5002,norway,1
+5003,norwegian cuisine,1
+5004,note taking,1
+5005,notification,1
+5006,notification failure,1
+5007,nrl teams,1
+5008,nuclear bombers,1
+5009,nursing,1
+5010,nurturing,1
+5011,nutrient absorption,1
+5012,nutrient deficiency,1
+5013,object boundaries,1
+5014,object oriented programming,1
+5015,object preservation,1
+5016,observational astronomy,1
+5017,obstacles,1
+5018,occupation,1
+5019,ocean conservation,1
+5020,office dynamics,1
+5021,oil industry,1
+5022,oil market,1
+5023,oil scarcity,1
+5024,old age,1
+5025,olympic governance,1
+5026,olympic hosting,1
+5027,olympic preparation,1
+5028,online abuse,1
+5029,online broadcasting,1
+5030,online competition,1
+5031,online discourse,1
+5032,online donations,1
+5033,online entertainment,1
+5034,online game,1
+5035,online harassment,1
+5036,online harms,1
+5037,online influence,1
+5038,online learning,1
+5039,online learning struggles,1
+5040,online multiplayer,1
+5041,online museum,1
+5042,online services,1
+5043,online voting,1
+5044,open dialogue,1
+5045,open source,1
+5046,open source software,1
+5047,open world,1
+5048,operating systems,1
+5049,operator theory,1
+5050,opetopes,1
+5051,opetopic cardinals,1
+5052,opetopic sets,1
+5053,opinion exchange,1
+5054,opinion polarization,1
+5055,opponent defense,1
+5056,opportunity creation,1
+5057,opposition,1
+5058,oppressive systems,1
+5059,optical detection,1
+5060,optical excitation,1
+5061,optical fields,1
+5062,optical flow estimation,1
+5063,optical focusing,1
+5064,optical imaging,1
+5065,optical lattice,1
+5066,optical processing,1
+5067,optical soliton,1
+5068,optical switching,1
+5069,optical waves,1
+5070,optimism,1
+5071,opulence,1
+5072,orbit,1
+5073,orchestra,1
+5074,order structure,1
+5075,order theory,1
+5076,ordinary moments,1
+5077,oreo,1
+5078,organ disease,1
+5079,organizational development,1
+5080,origin,1
+5081,orphanage life,1
+5082,orphaned children,1
+5083,oscar ceremony,1
+5084,oscar night,1
+5085,oscar nominations,1
+5086,oscars,1
+5087,oscillations,1
+5088,oscillatory systems,1
+5089,osmotic fragility test,1
+5090,outback,1
+5091,outdoor recreation,1
+5092,outdoor sports,1
+5093,outdoors,1
+5094,outlaw,1
+5095,outlier detection,1
+5096,oven baking,1
+5097,oven frying,1
+5098,overcoming challenges,1
+5099,overcoming obstacles,1
+5100,overlooked,1
+5101,overwhelm,1
+5102,ownership,1
+5103,oxidative stress,1
+5104,pacing issues,1
+5105,paleontology,1
+5106,pan frying,1
+5107,pandemic concerns,1
+5108,panini,1
+5109,parallel computing,1
+5110,parameter analysis,1
+5111,parameter optimization,1
+5112,parameterized complexity,1
+5113,parental concern,1
+5114,parental control,1
+5115,parental enablement,1
+5116,parental relationship,1
+5117,parenting challenge,1
+5118,parliament,1
+5119,parliamentary integrity,1
+5120,partial differential equations,1
+5121,particle behavior,1
+5122,particle simulations,1
+5123,partisan,1
+5124,partisan forces,1
+5125,party,1
+5126,party discipline,1
+5127,party donations,1
+5128,party integrity,1
+5129,party scandal,1
+5130,passenger traffic,1
+5131,password reset,1
+5132,past life,1
+5133,pasta alternative,1
+5134,path,1
+5135,path choices,1
+5136,path to god,1
+5137,pathology,1
+5138,patriotic film,1
+5139,patriotism,1
+5140,pay-per-view,1
+5141,pay-per-view event,1
+5142,paywall frustration,1
+5143,peace process,1
+5144,peace talks,1
+5145,pecans,1
+5146,peer pressure,1
+5147,penalty controversy,1
+5148,penalty decision,1
+5149,penalty try,1
+5150,penguins,1
+5151,penpals,1
+5152,pension contributions,1
+5153,pension deficit,1
+5154,pension plans,1
+5155,pension system,1
+5156,performance evaluation,1
+5157,perfume,1
+5158,perfume control,1
+5159,period detail,1
+5160,period piece,1
+5161,permutation statistics,1
+5162,persepolis fortification archive,1
+5163,personal accountability,1
+5164,personal achievement,1
+5165,personal choice,1
+5166,personal demons,1
+5167,personal goals,1
+5168,personal identity,1
+5169,personal interests,1
+5170,personal issues,1
+5171,personal legacy,1
+5172,personal narrative,1
+5173,personal safety,1
+5174,personal traits,1
+5175,personalized funerals,1
+5176,personalized medicine,1
+5177,personalized technology,1
+5178,pesto,1
+5179,pesto recipe,1
+5180,pet loss,1
+5181,pet ownership,1
+5182,pets,1
+5183,pharmacogenetics,1
+5184,phase-locked motors,1
+5185,philippines,1
+5186,philosophical themes,1
+5187,phoenix,1
+5188,phoenix dance,1
+5189,photogrammetry,1
+5190,photonic applications,1
+5191,photonic devices,1
+5192,photonic information,1
+5193,photonic technologies,1
+5194,photonics,1
+5195,photosynthesis,1
+5196,physical ability,1
+5197,physical characteristics,1
+5198,physical transformation,1
+5199,physiological processes,1
+5200,pianist,1
+5201,pie,1
+5202,piracy,1
+5203,pita,1
+5204,pita bread,1
+5205,plague,1
+5206,planetary colonization,1
+5207,planetary orbits,1
+5208,planning reform,1
+5209,plant care,1
+5210,plant expansion,1
+5211,plant interactions,1
+5212,plant manipulation,1
+5213,plants,1
+5214,plasma acceleration,1
+5215,plasma behavior,1
+5216,plasma physics,1
+5217,plastic surgery,1
+5218,platform frustration,1
+5219,platform reliability,1
+5220,platforms,1
+5221,play and imagination,1
+5222,player acquisition,1
+5223,player ban,1
+5224,player contribution,1
+5225,player development,1
+5226,player injuries,1
+5227,player interaction,1
+5228,player preference,1
+5229,player progression,1
+5230,player recruitment,1
+5231,player role,1
+5232,player selection,1
+5233,playwriting,1
+5234,pleasure,1
+5235,plot complexity,1
+5236,plot implications,1
+5237,plot inconsistencies,1
+5238,plot predictability,1
+5239,plot summary,1
+5240,plot suspense,1
+5241,podcasting,1
+5242,point cloud analysis,1
+5243,point cloud processing,1
+5244,pokemon go,1
+5245,polarization properties,1
+5246,police brutality,1
+5247,police headquarters,1
+5248,police investigation,1
+5249,policy implications,1
+5250,policy legislation,1
+5251,policy solutions,1
+5252,polish uprising,1
+5253,polish-soviet war,1
+5254,political achievement,1
+5255,political administration,1
+5256,political career,1
+5257,political concern,1
+5258,political correctness,1
+5259,political critique,1
+5260,political decline,1
+5261,political drama,1
+5262,political funding,1
+5263,political instability,1
+5264,political interference,1
+5265,political involvement,1
+5266,political issues,1
+5267,political leaders,1
+5268,political leadership,1
+5269,political lobbying,1
+5270,political opposition,1
+5271,political oppression,1
+5272,political policy,1
+5273,political power,1
+5274,political resistance,1
+5275,political response,1
+5276,political rights,1
+5277,political scrutiny,1
+5278,political sovereignty,1
+5279,political speculation,1
+5280,political statements,1
+5281,political surveillance,1
+5282,political system,1
+5283,political tensions,1
+5284,political uncertainty,1
+5285,political violence,1
+5286,polo,1
+5287,polydispersity effects,1
+5288,polynomial attacks,1
+5289,polynomial equations,1
+5290,polynomial maps,1
+5291,poor service,1
+5292,popular games,1
+5293,population,1
+5294,population inversion,1
+5295,portability,1
+5296,portable computing,1
+5297,portrait segmentation,1
+5298,portuguese honors,1
+5299,positive opetopes,1
+5300,post colonialism,1
+5301,post-apocalyptic survival,1
+5302,post-punk,1
+5303,postal voting,1
+5304,postwar survival,1
+5305,potential,1
+5306,poverty alleviation,1
+5307,power limitations,1
+5308,power settings,1
+5309,power sharing,1
+5310,powers and abilities,1
+5311,practical experience,1
+5312,prayer,1
+5313,precipitation,1
+5314,preconditioner design,1
+5315,predation,1
+5316,predator prey,1
+5317,prehistoric fantasy,1
+5318,prehistoric sites,1
+5319,premed stress,1
+5320,price comparison,1
+5321,price increase,1
+5322,prices,1
+5323,printing,1
+5324,prior knowledge,1
+5325,priorities,1
+5326,prison camp,1
+5327,prison correspondence,1
+5328,prison life,1
+5329,prison sentence,1
+5330,prison survival,1
+5331,privacy and security,1
+5332,privacy issues,1
+5333,private equity,1
+5334,privatisation,1
+5335,probabilistic inference,1
+5336,probability distribution,1
+5337,probability model,1
+5338,problem complexity,1
+5339,process algebras,1
+5340,processor features,1
+5341,product availability,1
+5342,product costs,1
+5343,product defect,1
+5344,product design,1
+5345,product dissatisfaction,1
+5346,product failure,1
+5347,product feedback,1
+5348,product recalls,1
+5349,product satisfaction,1
+5350,product value,1
+5351,production cost,1
+5352,production cuts,1
+5353,production processes,1
+5354,productivity,1
+5355,productivity tools,1
+5356,profanity,1
+5357,professional career,1
+5358,professional development,1
+5359,professional organizations,1
+5360,profit decline,1
+5361,profit growth,1
+5362,profit sharing,1
+5363,prognosis,1
+5364,program behavior,1
+5365,programming,1
+5366,programming decisions,1
+5367,progress,1
+5368,progression frustration,1
+5369,progressive policies,1
+5370,prominent families,1
+5371,promotion,1
+5372,promotion and relegation,1
+5373,property rights,1
+5374,protagonist,1
+5375,provider comparison,1
+5376,provider switch,1
+5377,prussia,1
+5378,psychedelic use,1
+5379,psychic phenomenon,1
+5380,psychoanalysis,1
+5381,psychological themes,1
+5382,public accountability,1
+5383,public appearance,1
+5384,public art,1
+5385,public backlash,1
+5386,public consultation,1
+5387,public criticism,1
+5388,public debate,1
+5389,public embarrassment,1
+5390,public feedback,1
+5391,public health policy,1
+5392,public history,1
+5393,public holiday,1
+5394,public incident,1
+5395,public infrastructure,1
+5396,public outrage,1
+5397,public panic,1
+5398,public participation,1
+5399,public perception,1
+5400,public records,1
+5401,public relations,1
+5402,public spending,1
+5403,public transit,1
+5404,public transportation,1
+5405,public vote,1
+5406,public voting,1
+5407,publications,1
+5408,punishment,1
+5409,punk rock,1
+5410,purchase,1
+5411,qatar,1
+5412,quality of service,1
+5413,quantum cosmology,1
+5414,quantum error correction,1
+5415,quantum gravity,1
+5416,quantum information processing,1
+5417,quantum interference,1
+5418,quantum key distribution,1
+5419,quantum memory,1
+5420,quantum sensors,1
+5421,quantum simulation,1
+5422,quantum state control,1
+5423,quentin tarantino,1
+5424,quest progression,1
+5425,quitting smoking,1
+5426,race results,1
+5427,racial equality,1
+5428,racial inequality,1
+5429,racial prejudice,1
+5430,racial stereotypes,1
+5431,racial tension,1
+5432,racing drivers,1
+5433,radiation effects,1
+5434,radicalization,1
+5435,radio host,1
+5436,radio technology,1
+5437,radioactive background,1
+5438,railgun,1
+5439,railgun design,1
+5440,railway,1
+5441,rainbow six siege,1
+5442,rainwater collection,1
+5443,ranching,1
+5444,ranking,1
+5445,ranking impact,1
+5446,rational surface singularities,1
+5447,raven,1
+5448,rayleigh-benard convection,1
+5449,reader preferences,1
+5450,reading,1
+5451,real data,1
+5452,real estate investment,1
+5453,real-time broadcasting,1
+5454,reality exploration,1
+5455,reality tv conflict,1
+5456,reason,1
+5457,rebellious spirit,1
+5458,rebirth cycle,1
+5459,rebuilding,1
+5460,rebuilding society,1
+5461,receiving yards,1
+5462,reception,1
+5463,recession,1
+5464,recognition criteria,1
+5465,reconquest,1
+5466,recovery process,1
+5467,recreational access,1
+5468,recurrent neural network,1
+5469,recursive structures,1
+5470,red blood cells,1
+5471,reddit,1
+5472,redemption themes,1
+5473,referral program,1
+5474,refreshment,1
+5475,refugee journey,1
+5476,refugee processing,1
+5477,refugee quota,1
+5478,refugee settlement,1
+5479,region of interest,1
+5480,regional culture,1
+5481,regional development,1
+5482,regional disparity,1
+5483,regional economics,1
+5484,regional operations,1
+5485,regional wine production,1
+5486,regression,1
+5487,regulatory approval,1
+5488,regulatory compliance,1
+5489,regulatory delay,1
+5490,regulatory oversight,1
+5491,reintegration,1
+5492,relations,1
+5493,relationship anxiety,1
+5494,relationship challenges,1
+5495,relationship concerns,1
+5496,relationship conflict,1
+5497,relationship doubts,1
+5498,relationship drama,1
+5499,relationship seeking,1
+5500,relationship trauma,1
+5501,relaxation behavior,1
+5502,relief efforts,1
+5503,religion and society,1
+5504,religious fanaticism,1
+5505,religious hate crime,1
+5506,religious influence,1
+5507,religious tolerance,1
+5508,remake,1
+5509,renaissance art,1
+5510,rennaissance,1
+5511,renovation,1
+5512,repair,1
+5513,replacement program,1
+5514,report abuse,1
+5515,report system,1
+5516,report verification,1
+5517,representation theory,1
+5518,repression,1
+5519,reputation damage,1
+5520,research challenge,1
+5521,research contributions,1
+5522,research directions,1
+5523,residential area,1
+5524,residential buildings,1
+5525,residents' frustration,1
+5526,resignation calls,1
+5527,resistance to change,1
+5528,resolve,1
+5529,resource management,1
+5530,resourcefulness,1
+5531,restaurant,1
+5532,restaurant selection,1
+5533,restaurant service,1
+5534,retail growth,1
+5535,retail technology,1
+5536,retail transformation,1
+5537,retrospectives,1
+5538,revenue sharing,1
+5539,reverie,1
+5540,rewards,1
+5541,reynolds number,1
+5542,rheology,1
+5543,rhubarb,1
+5544,rhyme scheme,1
+5545,riemann zeta function,1
+5546,risk,1
+5547,risk management,1
+5548,risk mitigation,1
+5549,risk taking,1
+5550,ritual,1
+5551,road infrastructure,1
+5552,roasted vegetables,1
+5553,roasting vegetables,1
+5554,robotics application,1
+5555,rock formations,1
+5556,role model,1
+5557,role-playing,1
+5558,roman society,1
+5559,romantic entanglement,1
+5560,romantic interest,1
+5561,romantic love,1
+5562,romantic subplot,1
+5563,ronnie o'sullivan,1
+5564,royal madness,1
+5565,royal restoration,1
+5566,royal retirement,1
+5567,royal succession,1
+5568,royalty payments,1
+5569,rugby league reform,1
+5570,rugby schedule,1
+5571,rugby season structure,1
+5572,ruins,1
+5573,rumors,1
+5574,running,1
+5575,rural development,1
+5576,rural ireland,1
+5577,rural life,1
+5578,rural roads,1
+5579,s'mores,1
+5580,sailing,1
+5581,salad recipe,1
+5582,sales process,1
+5583,saliency detection,1
+5584,salsa recipe,1
+5585,samurai duel,1
+5586,sanity,1
+5587,satellite technology,1
+5588,satisfiability,1
+5589,satisfiability problems,1
+5590,saturable absorber,1
+5591,sauce making,1
+5592,sauce recipe,1
+5593,scaling law,1
+5594,scarcity,1
+5595,scattering theory,1
+5596,scene segmentation,1
+5597,scene understanding,1
+5598,scenery,1
+5599,scent,1
+5600,scheduling change,1
+5601,school curriculum,1
+5602,school experience,1
+5603,school facilities,1
+5604,school rivalry,1
+5605,school spirit,1
+5606,school violence,1
+5607,sci-fi,1
+5608,sci-fi adventure,1
+5609,sci-fi horror,1
+5610,sci-fi thriller,1
+5611,scientific innovation,1
+5612,scottish band,1
+5613,scottish heritage,1
+5614,scottish highlands,1
+5615,scottish nobility,1
+5616,scottish politics,1
+5617,scouting,1
+5618,screenplay awards,1
+5619,screenwriter,1
+5620,sea shells,1
+5621,seafloor analysis,1
+5622,search and rescue,1
+5623,search for companionship,1
+5624,search for peace,1
+5625,season restructuring,1
+5626,season structure,1
+5627,seasonal experiences,1
+5628,seasonal meal,1
+5629,seasonal pricing,1
+5630,seasoning food,1
+5631,secrecy,1
+5632,secret organization,1
+5633,sector,1
+5634,sector performance,1
+5635,security analysis,1
+5636,security configuration,1
+5637,security incident,1
+5638,security technology,1
+5639,segmentation evaluation,1
+5640,self comparison,1
+5641,self harm,1
+5642,self help,1
+5643,self-attention mechanisms,1
+5644,self-awareness,1
+5645,self-consciousness,1
+5646,self-empowerment,1
+5647,self-growth,1
+5648,self-identity,1
+5649,self-protection,1
+5650,selfishness,1
+5651,semantic alignment,1
+5652,semantic integration,1
+5653,semiconductor shortage,1
+5654,sensing,1
+5655,sensor optimization,1
+5656,sensory overload,1
+5657,sequel comparison,1
+5658,sequel critique,1
+5659,sequel release,1
+5660,sequence data,1
+5661,sequence data analysis,1
+5662,sequence modeling,1
+5663,server components,1
+5664,service improvement,1
+5665,service launch,1
+5666,service quality,1
+5667,service reliability,1
+5668,service-oriented computing,1
+5669,session musician,1
+5670,sets,1
+5671,settings,1
+5672,settlement,1
+5673,sexual assault,1
+5674,sexual content,1
+5675,sexual identity,1
+5676,sexualization of minors,1
+5677,shadow,1
+5678,shame,1
+5679,shape model,1
+5680,shareholder opposition,1
+5681,shear stress,1
+5682,sherlock holmes,1
+5683,ship construction,1
+5684,ship deployment,1
+5685,shipping costs,1
+5686,shortcake,1
+5687,show choir,1
+5688,show decline,1
+5689,show eviction,1
+5690,show format,1
+5691,show production,1
+5692,showdown,1
+5693,showroom experience,1
+5694,shrinking,1
+5695,siberia,1
+5696,sibling dynamics,1
+5697,sibling support,1
+5698,sickle cell disease,1
+5699,sigma points,1
+5700,sign language,1
+5701,signal amplification,1
+5702,signal analysis,1
+5703,signal degradation,1
+5704,signal focusing,1
+5705,signal modulation,1
+5706,signal transmission,1
+5707,silent film,1
+5708,silent murder,1
+5709,silicon defects,1
+5710,silicon technology,1
+5711,similar media,1
+5712,simplicity,1
+5713,simulation,1
+5714,single life,1
+5715,single parent,1
+5716,singularity theory,1
+5717,sister's death,1
+5718,sitcom,1
+5719,site to site vpn,1
+5720,size perception,1
+5721,skill,1
+5722,skill analysis,1
+5723,skill customization,1
+5724,skill levels,1
+5725,skin cancer detection,1
+5726,skin lesion analysis,1
+5727,sky,1
+5728,sky observation,1
+5729,sky uk,1
+5730,sleep quality,1
+5731,sleep resistance,1
+5732,slovenian history,1
+5733,small business,1
+5734,small town drama,1
+5735,small village,1
+5736,smart devices,1
+5737,smart home,1
+5738,smartphone innovation,1
+5739,sncb nmbs,1
+5740,snowy landscapes,1
+5741,soccer,1
+5742,soccer careers,1
+5743,soccer league,1
+5744,soccer strategy,1
+5745,social accountability,1
+5746,social activism,1
+5747,social advocacy,1
+5748,social allegory,1
+5749,social assistance,1
+5750,social bonding,1
+5751,social cognition,1
+5752,social cohesion,1
+5753,social comparison,1
+5754,social conflict,1
+5755,social connection,1
+5756,social consciousness,1
+5757,social control,1
+5758,social development,1
+5759,social fear,1
+5760,social features,1
+5761,social hierarchy,1
+5762,social impact,1
+5763,social media harassment,1
+5764,social media impact,1
+5765,social media influence,1
+5766,social networks,1
+5767,social ostracization,1
+5768,social practice,1
+5769,social security,1
+5770,social services,1
+5771,social stigma,1
+5772,social structure,1
+5773,social theory,1
+5774,social units,1
+5775,social values,1
+5776,social work,1
+5777,societal change,1
+5778,societal expectations,1
+5779,societal influence,1
+5780,societal inversion,1
+5781,societal trends,1
+5782,society control,1
+5783,socioeconomic disparity,1
+5784,socioeconomics,1
+5785,software,1
+5786,software compatibility,1
+5787,software competition,1
+5788,software engineering,1
+5789,software failure,1
+5790,software systems,1
+5791,software tools,1
+5792,solace,1
+5793,solar corona,1
+5794,solar corona heating,1
+5795,solar energy,1
+5796,solar physics,1
+5797,solar wind acceleration,1
+5798,soldier camaraderie,1
+5799,solid state physics,1
+5800,solid structure,1
+5801,solo album,1
+5802,solo artist,1
+5803,solo career,1
+5804,solubility,1
+5805,solvable length,1
+5806,somalia,1
+5807,son of the evening,1
+5808,song origins,1
+5809,sonochemistry,1
+5810,soul music,1
+5811,sound effects,1
+5812,sound quality,1
+5813,sound sharing,1
+5814,soundtrack quality,1
+5815,south,1
+5816,southeast asian cuisine,1
+5817,southern culture,1
+5818,southern italian cuisine,1
+5819,southern woods,1
+5820,southwestern,1
+5821,southwestern cuisine,1
+5822,sovereignty,1
+5823,soviet history,1
+5824,soviets,1
+5825,space adventure,1
+5826,space propulsion,1
+5827,space station,1
+5828,spacecraft,1
+5829,spaghetti squash,1
+5830,spam management,1
+5831,spam prevention,1
+5832,spanish culture,1
+5833,sparse dictionaries,1
+5834,spatial correlation,1
+5835,spatial econometrics,1
+5836,spatial information,1
+5837,spatial organization,1
+5838,spatial relationships,1
+5839,speaking,1
+5840,special forces,1
+5841,speculation,1
+5842,speed technology,1
+5843,spellcasting,1
+5844,spiced butter,1
+5845,spicy dish,1
+5846,spicy salsa,1
+5847,spin-offs,1
+5848,spinach,1
+5849,spirit world,1
+5850,spiritual awakening,1
+5851,spiritual encounter,1
+5852,spiritual retreat,1
+5853,sports equipment,1
+5854,sports facilities,1
+5855,sports film,1
+5856,sports finance,1
+5857,sports hall of fame,1
+5858,sports infrastructure,1
+5859,sports injury,1
+5860,sports integrity,1
+5861,sports justice,1
+5862,sports law,1
+5863,sports league,1
+5864,sports management,1
+5865,sports medicine,1
+5866,sports rivalry,1
+5867,sports safety,1
+5868,sports scheduling,1
+5869,sprint competition,1
+5870,sprinter,1
+5871,spying,1
+5872,squad,1
+5873,squeezed vacuum,1
+5874,st. louis,1
+5875,stability,1
+5876,stadium,1
+5877,stadium evacuation,1
+5878,stage,1
+5879,stakeholder concerns,1
+5880,stalemate,1
+5881,stan lee,1
+5882,stardust,1
+5883,state holiday,1
+5884,state-owned companies,1
+5885,statehood,1
+5886,statistical inference,1
+5887,statistics,1
+5888,steak,1
+5889,steak sandwich,1
+5890,steam engine,1
+5891,steampunk,1
+5892,steel cage matches,1
+5893,stellar imagery,1
+5894,stem,1
+5895,stew preparation,1
+5896,stock exchange merger,1
+5897,stock market analysis,1
+5898,stock market performance,1
+5899,stone tools,1
+5900,storage,1
+5901,storm damage,1
+5902,storm survival,1
+5903,stormwater management,1
+5904,story,1
+5905,story analysis,1
+5906,story expansion,1
+5907,story resolution,1
+5908,story role,1
+5909,storyline analysis,1
+5910,stranded,1
+5911,strange occurrences,1
+5912,stranger,1
+5913,stranger interaction,1
+5914,strategic management,1
+5915,strategic partnerships,1
+5916,strategic planning,1
+5917,strategy game,1
+5918,strategy tips,1
+5919,strawberry dessert,1
+5920,streaming,1
+5921,streaming growth,1
+5922,stress relief,1
+5923,striker,1
+5924,strong coupling,1
+5925,structure from motion,1
+5926,structured prediction,1
+5927,struggle against tyranny,1
+5928,student debt,1
+5929,student engagement,1
+5930,student focus,1
+5931,student job,1
+5932,style,1
+5933,subconscious,1
+5934,submarine warfare,1
+5935,submodule relations,1
+5936,subplot resolution,1
+5937,subreddit discussion,1
+5938,subreddit rules,1
+5939,subsidy reduction,1
+5940,substance abuse,1
+5941,substance effects,1
+5942,suffrage movement,1
+5943,sugar cookies,1
+5944,suicidal thoughts,1
+5945,summer courses,1
+5946,summer dish,1
+5947,summer meal,1
+5948,sundance film festival,1
+5949,sunset,1
+5950,super bowl halftime show,1
+5951,super hero,1
+5952,superconducting circuits,1
+5953,superhero abilities,1
+5954,superhero conflict,1
+5955,superhero franchise,1
+5956,superhero genre,1
+5957,superhero mentor,1
+5958,superhuman abilities,1
+5959,supernatural fear,1
+5960,supernatural force,1
+5961,supernatural horror,1
+5962,superposition,1
+5963,superpower discovery,1
+5964,supply and demand,1
+5965,supply demand,1
+5966,supply disruption,1
+5967,supply logistics,1
+5968,supply shortage,1
+5969,support community,1
+5970,support group,1
+5971,support networks,1
+5972,support services,1
+5973,supporting character,1
+5974,surface reconstruction,1
+5975,surface singularities,1
+5976,surgical procedures,1
+5977,surprise,1
+5978,surreal world,1
+5979,surveillance risks,1
+5980,survey findings,1
+5981,survey paper,1
+5982,survey participation,1
+5983,survival horror,1
+5984,survival journey,1
+5985,suspense thriller,1
+5986,suspension,1
+5987,suspension issues,1
+5988,suspension of disbelief,1
+5989,sustainable transportation,1
+5990,sustenance,1
+5991,swiss history,1
+5992,switzerland,1
+5993,sword,1
+5994,symbolism of light,1
+5995,symplectic geometry,1
+5996,symplectic structure,1
+5997,symptoms of illness,1
+5998,synaptic plasticity,1
+5999,synthetic aperture sonar,1
+6000,syria,1
+6001,syrian civil war,1
+6002,syrian conflict,1
+6003,syrian government,1
+6004,system analysis,1
+6005,system design,1
+6006,system dynamics,1
+6007,system stability,1
+6008,systemic discrimination,1
+6009,systemic issues,1
+6010,systemic racism,1
+6011,tablet market competition,1
+6012,tactics,1
+6013,tailgating,1
+6014,talent shortage,1
+6015,talmudic studies,1
+6016,tango,1
+6017,tantrums,1
+6018,tart,1
+6019,task based learning,1
+6020,task completion,1
+6021,task recognition,1
+6022,tax reform,1
+6023,taxation,1
+6024,taxidermy,1
+6025,taxonomy,1
+6026,teacher behavior,1
+6027,teacher conflict,1
+6028,team adventure,1
+6029,team affiliations,1
+6030,team captaincy,1
+6031,team challenge,1
+6032,team conflict,1
+6033,team leadership,1
+6034,team name changes,1
+6035,team participation,1
+6036,team pursuit,1
+6037,team sports,1
+6038,team struggle,1
+6039,team tour,1
+6040,tech companies,1
+6041,technical malfunction,1
+6042,technical skills,1
+6043,technical support,1
+6044,techniques,1
+6045,technological change,1
+6046,technological development,1
+6047,technological experimentation,1
+6048,technology advancement,1
+6049,technology development,1
+6050,technology ethics,1
+6051,technology impact,1
+6052,technology in classrooms,1
+6053,technology leadership,1
+6054,technology regulation,1
+6055,technology research,1
+6056,technology themes,1
+6057,technology upgrade,1
+6058,technology use,1
+6059,teen behavior,1
+6060,teen drama,1
+6061,teen heroes,1
+6062,teen rehabilitation,1
+6063,teen suicide,1
+6064,teen titans,1
+6065,teenage autonomy,1
+6066,teenage conflict,1
+6067,teenage emotions,1
+6068,teenage life,1
+6069,teenage pregnancy,1
+6070,teenage rebellion,1
+6071,teenage years,1
+6072,telecom regulation,1
+6073,telecom security,1
+6074,telephone,1
+6075,television character,1
+6076,television deals,1
+6077,television episode,1
+6078,television production,1
+6079,television scoring,1
+6080,television show critique,1
+6081,television universe,1
+6082,temptation,1
+6083,territorial boundaries,1
+6084,territorial expansion,1
+6085,territoriality,1
+6086,terrorism relief,1
+6087,test anxiety,1
+6088,text,1
+6089,text classification,1
+6090,text data analysis,1
+6091,textile design,1
+6092,thai cuisine,1
+6093,the simpsons,1
+6094,theatre performance,1
+6095,thematic depth,1
+6096,theme exploration,1
+6097,theme park,1
+6098,theme party,1
+6099,themed design,1
+6100,themes of love,1
+6101,theorems,1
+6102,theoretical computer science,1
+6103,theoretical modeling,1
+6104,theoretical models,1
+6105,theoretical research,1
+6106,therapeutic applications,1
+6107,thermal conduction,1
+6108,thermal environment,1
+6109,thermal properties,1
+6110,thermal systems,1
+6111,thermodynamic properties,1
+6112,thinker,1
+6113,third country,1
+6114,third-party apps,1
+6115,threat response,1
+6116,ticket sales,1
+6117,ticket security,1
+6118,time and space,1
+6119,time complexity,1
+6120,time loop,1
+6121,time lord,1
+6122,time manipulation,1
+6123,time passage,1
+6124,time war,1
+6125,tissue regeneration,1
+6126,tokyo,1
+6127,tomatoes,1
+6128,tool wear,1
+6129,topological data analysis,1
+6130,topological dynamical system,1
+6131,tort law,1
+6132,torture prevention,1
+6133,totalitarian regime,1
+6134,totalitarianism,1
+6135,touch,1
+6136,tourism impact,1
+6137,tourism industry,1
+6138,toxic environment,1
+6139,toxic workplace,1
+6140,toxicity,1
+6141,toy relationships,1
+6142,toys,1
+6143,trade war,1
+6144,traditional broadcasters,1
+6145,traditional leadership,1
+6146,traffic congestion,1
+6147,train station,1
+6148,training methods,1
+6149,training strategy,1
+6150,traitor tracing,1
+6151,tranquility,1
+6152,transaction fees,1
+6153,transatlantic relations,1
+6154,transfer market,1
+6155,transfer policy,1
+6156,transfer speculation,1
+6157,transformative abilities,1
+6158,transformer networks,1
+6159,transgender health,1
+6160,transgender rights,1
+6161,transience,1
+6162,translator,1
+6163,transphobia,1
+6164,transport,1
+6165,transport disruption,1
+6166,transportation costs,1
+6167,transportation equity,1
+6168,transportation history,1
+6169,transportation networks,1
+6170,trauma and recovery,1
+6171,travel chaos,1
+6172,travel restrictions,1
+6173,treaties,1
+6174,treatment options,1
+6175,trends,1
+6176,trial,1
+6177,tribal society,1
+6178,tribe,1
+6179,tribute,1
+6180,trickery,1
+6181,trickster,1
+6182,trust break,1
+6183,trust concerns,1
+6184,tsunami,1
+6185,tsunami warning,1
+6186,tunisia,1
+6187,tv career,1
+6188,tv production,1
+6189,tv regularization,1
+6190,tv show dynamics,1
+6191,twist,1
+6192,two dimensional crystals,1
+6193,two-dimensional materials,1
+6194,typing frustration,1
+6195,typing speed,1
+6196,typing tool,1
+6197,u-net,1
+6198,uad plugins,1
+6199,ufc,1
+6200,uk,1
+6201,uk economy,1
+6202,uk government,1
+6203,uk innovation,1
+6204,ukip,1
+6205,ukraine conflict,1
+6206,unanswered questions,1
+6207,uncertainty analysis,1
+6208,uncertainty aware learning,1
+6209,uncertainty handling,1
+6210,uncertainty modeling,1
+6211,unconscious mind,1
+6212,underdog,1
+6213,underground fighting,1
+6214,underground world,1
+6215,underrated movie,1
+6216,underwater analysis,1
+6217,underwater applications,1
+6218,underwater mission,1
+6219,underworld conflict,1
+6220,unions,1
+6221,united nations,1
+6222,univalence axiom,1
+6223,university,1
+6224,university life,1
+6225,university professor,1
+6226,unpredictability,1
+6227,unsupervised segmentation,1
+6228,upgradeability,1
+6229,urban design,1
+6230,urban environment,1
+6231,urban exploration,1
+6232,urban living,1
+6233,urban parks,1
+6234,urban poverty,1
+6235,urban redevelopment,1
+6236,urban scene segmentation,1
+6237,urban setting,1
+6238,urban traffic,1
+6239,user behavior,1
+6240,user data control,1
+6241,user management,1
+6242,user preferences,1
+6243,user study,1
+6244,utopia,1
+6245,vacation awkwardness,1
+6246,vaccination efforts,1
+6247,vaccine,1
+6248,vaccine donation,1
+6249,vacuum state,1
+6250,validation,1
+6251,value investing,1
+6252,van der waals interactions,1
+6253,van gogh,1
+6254,var system,1
+6255,variational autoencoder,1
+6256,variational model,1
+6257,vaudeville,1
+6258,vegan cuisine,1
+6259,vegan recipe,1
+6260,vegetable cooking,1
+6261,vegetable oil,1
+6262,vegetable preparation,1
+6263,vegetable salad,1
+6264,vegetable stew,1
+6265,vehicle combat,1
+6266,vehicle efficiency,1
+6267,vehicle features,1
+6268,venture capital,1
+6269,versatility,1
+6270,veterans,1
+6271,victim support,1
+6272,video calls,1
+6273,video compression,1
+6274,video encoding,1
+6275,video game consoles,1
+6276,video game music,1
+6277,video optimization,1
+6278,video technology,1
+6279,viewer engagement,1
+6280,viewer numbers,1
+6281,viewer preferences,1
+6282,viewing habits,1
+6283,vigilante justice,1
+6284,viking era,1
+6285,viking warrior,1
+6286,village life,1
+6287,villain introduction,1
+6288,villain portrayal,1
+6289,vineyard work,1
+6290,vinyl records,1
+6291,violence in sports,1
+6292,visa process,1
+6293,visa reform,1
+6294,viscosity,1
+6295,visual art,1
+6296,visual patterns,1
+6297,visual recognition,1
+6298,visualization techniques,1
+6299,vitamin deficiencies,1
+6300,viticulture,1
+6301,vocabulary acquisition,1
+6302,voice actor,1
+6303,voter behavior,1
+6304,voter intention,1
+6305,voter reaction,1
+6306,voting process,1
+6307,vulnerability,1
+6308,wages,1
+6309,waiting,1
+6310,waiting in line,1
+6311,wales,1
+6312,wanderer,1
+6313,war drama,1
+6314,war experiences,1
+6315,war funding,1
+6316,war memories,1
+6317,war portrayal,1
+6318,war themes,1
+6319,war veteran,1
+6320,warfare technology,1
+6321,warrior journey,1
+6322,water management,1
+6323,wave characteristics,1
+6324,wave properties,1
+6325,wealth inequality,1
+6326,weapon,1
+6327,weapon infusion,1
+6328,weapon legend,1
+6329,weapon selection,1
+6330,weapon systems,1
+6331,weapon use,1
+6332,wearable devices,1
+6333,wearable technology,1
+6334,weather mechanics,1
+6335,weather patterns,1
+6336,weaving,1
+6337,website traffic,1
+6338,wedding story,1
+6339,wellness,1
+6340,western,1
+6341,western film,1
+6342,western genre,1
+6343,whale conservation,1
+6344,whales,1
+6345,whispers,1
+6346,whole wheat,1
+6347,wild nature,1
+6348,wildlife conservation,1
+6349,wimbledon,1
+6350,wimp detection,1
+6351,wind,1
+6352,windows settings,1
+6353,wine classification,1
+6354,wine tourism,1
+6355,wine types,1
+6356,winter night,1
+6357,winter sports,1
+6358,wishful thinking,1
+6359,witchcraft,1
+6360,wizarding world,1
+6361,women's roles,1
+6362,women's suffrage,1
+6363,woody allen,1
+6364,work culture,1
+6365,work dissatisfaction,1
+6366,work environment,1
+6367,work satisfaction,1
+6368,working class,1
+6369,workload,1
+6370,workload management,1
+6371,workplace burnout,1
+6372,workplace humor,1
+6373,world,1
+6374,world building,1
+6375,world cup preparation,1
+6376,world cup qualification,1
+6377,world rugby,1
+6378,world series,1
+6379,world title,1
+6380,world war i,1
+6381,world war impact,1
+6382,world's fair design,1
+6383,worship,1
+6384,writing skills,1
+6385,wrongful death,1
+6386,wuxia,1
+6387,wwe,1
+6388,wwe championship,1
+6389,xenon detector,1
+6390,yang-baxter equation,1
+6391,yield stress,1
+6392,yoruba culture,1
+6393,young adult fiction,1
+6394,youth culture,1
+6395,youth development,1
+6396,youth opportunities,1
+6397,youth trends,1
+6398,youtube,1
+6399,yugoslavia,1
+6400,yukawa particles,1
+6401,zionism,1
+6402,zombie fiction,1
+6403,zombies,1
+6404,zoo,1
+6405,zverev,1

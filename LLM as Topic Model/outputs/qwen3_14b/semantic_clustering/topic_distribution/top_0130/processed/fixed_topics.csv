@@ -1,0 +1,131 @@
+topic_id,topic,n_documents
+0,Cooking,768
+1,Romance,429
+2,Identity,388
+3,Emotions,330
+4,Adventure,329
+5,Resilience,310
+6,Family,305
+7,Segmentation,305
+8,Nature,300
+9,History,286
+10,Personal Growth,278
+11,Baking,277
+12,Deep Learning,276
+13,Education,264
+14,Dishes,263
+15,Politics,245
+16,Government,237
+17,Film Criticism,221
+18,Mystery,216
+19,Produce,215
+20,Music,211
+21,Friendship,210
+22,Cinema,201
+23,Economy,199
+24,Machine Learning,199
+25,Film Genres,196
+26,Life Journey,192
+27,Virtues,192
+28,Medical Imaging,185
+29,Characters,184
+30,Desserts,183
+31,Filmmaking,181
+32,Mental Health,180
+33,Psychology,177
+34,Suffering,177
+35,Careers,175
+36,Sports,173
+37,Fantasy,168
+38,Religion,163
+39,Relationships,161
+40,Business,157
+41,Philosophy,155
+42,Human Rights,152
+43,Resistance,150
+44,Warfare,150
+45,Comedy,149
+46,Conflict,143
+47,Technology,141
+48,Grief,139
+49,Diplomacy,138
+50,Loneliness,136
+51,Research,136
+52,Storytelling,136
+53,Culture,135
+54,Entertainment,133
+55,Community,132
+56,Acting,124
+57,Computer Vision,124
+58,Survival,119
+59,Literature,118
+60,Sauces,118
+61,Science Fiction,118
+62,Leadership,117
+63,Competition,116
+64,Fine Art,116
+65,Ethics,114
+66,Meats,111
+67,Law,109
+68,Society,104
+69,Football,99
+70,Power,98
+71,Charity,96
+72,Video Games,96
+73,Seasonings,93
+74,Inequality,92
+75,Cooperation,89
+76,Dreams,89
+77,Justice,87
+78,Television,85
+79,Urban,83
+80,Awards,80
+81,Medicine,80
+82,Algorithms,79
+83,Crime,76
+84,Environment,76
+85,Music Industry,75
+86,Childhood,74
+87,Ambition,72
+88,Supernatural,72
+89,Countries,71
+90,Discrimination,71
+91,Film Industry,68
+92,Cuisines,67
+93,Military,67
+94,Superheroes,67
+95,Abstractions,66
+96,Healthcare,66
+97,Parenting,66
+98,Support,66
+99,Travel,66
+100,Anxiety,64
+101,Deception,64
+102,Heritage,63
+103,Musicians,63
+104,Dairy,62
+105,Mathematics,62
+106,Image Processing,60
+107,Diseases,59
+108,Heroism,59
+109,Labor,59
+110,Public Opinion,59
+111,Writing,59
+112,Consumers,58
+113,Epidemics,58
+114,Holidays,58
+115,Time,58
+116,Corruption,57
+117,European Union,56
+118,Game Mechanics,56
+119,Death,55
+120,IT Systems,55
+121,Animals,54
+122,Corporate,54
+123,Earth Science,54
+124,Investing,54
+125,Secrets,54
+126,Creativity,53
+127,Energy,53
+128,Human Condition,53
+129,Transport,53

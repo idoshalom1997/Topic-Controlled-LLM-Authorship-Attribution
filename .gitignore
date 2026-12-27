@@ -1,0 +1,24 @@
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+bertopic_env/
+
+# fastText language identification model (download separately, see README)
+lid.176.bin
+
+# Large files that the notebooks generate
+Embedding Data/*.pkl
+Embedding Data/*.npy
+RAID Topic Vectors/*_topic_vectors.csv
+RAID Topic-Aware SVM/lda_fold_topic_vectors/
+RAID Skewed Training/lda_topic_vectors/
+LLM as Topic Model/data/
+LLM as Topic Model/outputs/*/semantic_clustering/fingerprint_interpretability/
+
+# Search checkpoints
+*checkpoint.csv
+!RAID Skewed Training/*_validation_checkpoint.csv

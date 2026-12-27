@@ -1,0 +1,9 @@
+domain,role,home_model,train_prompts,validation_prompts,pool_prompts
+recipes,home,gpt4,1369,137,1232
+abstracts,home,mpt-chat,1361,136,1225
+books,home,mistral-chat,1424,142,1282
+news,home,llama-chat,1406,141,1265
+poetry,home,cohere-chat,1402,140,1262
+reddit,neutral,,1107,111,996
+reviews,neutral,,733,73,660
+wiki,neutral,,1386,139,1247

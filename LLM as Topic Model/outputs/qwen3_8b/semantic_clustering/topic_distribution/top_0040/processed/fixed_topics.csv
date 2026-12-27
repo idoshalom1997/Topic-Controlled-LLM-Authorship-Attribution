@@ -1,0 +1,41 @@
+topic_id,topic,n_documents
+0,Cooking,750
+1,Ingredients,666
+2,Cinema,444
+3,Baking,376
+4,Identity,347
+5,Image Segmentation,337
+6,Nature,297
+7,Love,294
+8,Deep Learning,276
+9,Family,267
+10,Emotions,260
+11,Dishes,243
+12,Adventure,241
+13,Education,217
+14,Economy,210
+15,Personal Growth,209
+16,Politics,208
+17,Government,195
+18,Characters,192
+19,Music,183
+20,Friendship,181
+21,Computer Vision,179
+22,Business,177
+23,Resilience,168
+24,Machine Learning,164
+25,Medical Imaging,162
+26,Acting,159
+27,Hope,155
+28,Desserts,147
+29,Mystery,144
+30,Memory,139
+31,Storytelling,136
+32,Sports,133
+33,Mental Health,131
+34,Art,126
+35,Comedy,122
+36,Hardship,117
+37,Community,115
+38,War,112
+39,Religion,111
