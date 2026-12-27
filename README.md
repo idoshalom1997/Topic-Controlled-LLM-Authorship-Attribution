@@ -17,6 +17,9 @@ pip install -r requirements.txt            # all notebooks except the two BERTop
 pip install -r requirements-bertopic.txt   # the two BERTopic notebooks and Embedding Data/compute_embeddings.py
 ```
 
+The notebooks are opened with Jupyter or with VS Code.<br>
+The three scripts in `LLM as Topic Model/` also need vLLM and transformers, which were installed on the computing cluster and are not listed in the requirements files.
+
 Two more things are needed before running:
 
 1. **The RAID dataset.** It is loaded inside the notebooks with `from raid.utils import load_data` (the `raid-bench` package), which downloads the data on the first call.
