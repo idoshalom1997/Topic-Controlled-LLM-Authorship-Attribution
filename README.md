@@ -65,25 +65,48 @@ All the notebooks are uploaded with their outputs, so the results can also be re
 | Folder | Role in the thesis |
 |---|---|
 | `RAID Topic-Aware SVM/` | The linear classifier with topic and word interaction features, with the RAID domains and with the LDA topics as the topic.<br>For each of the two there is a C search notebook and a final notebook. |
-| `RAID Skewed Training/` | Training sets in which the domain is related to the language model (details in Appendix F).<br>Run `Data Preparation` first, then the search notebooks, then the three final notebooks.<br>Each final notebook reads the result file that its search notebook saves. |
+| `RAID Skewed Training/` | Training sets in which the domain is related to the language model (details in Appendix F).<br>Run `Data Preparation` first.<br>Then run `LDA K Search` and `LDA`, and only after them `Topic-Aware SVM C Search` and `Topic-Aware SVM`, which read the topic vectors that the `LDA` notebook saves.<br>`Linear SVM C Search` and `Linear SVM` can be run at any point after `Data Preparation`.<br>Each final notebook reads the result file that its search notebook saves, and these three result files are included. |
 
 ### LLMTopic (`LLM as Topic Model/`)
 
-- `LLM Qwen - RAID for Thesis.ipynb` is the main notebook.<br>
-  It prepares the input files of Qwen3 in `data/`, and later reads the topic assignments from `outputs/`, estimates the fingerprints and attributes the test documents.
-- `topic_discovery_queries.py`, `fixed_topic_distribution_queries.py` and `discovery_test_topic_distribution_queries.py` are the scripts that query Qwen3 with vLLM (topic discovery, and assignment of the training, discovery and test documents).<br>
-  They need a GPU and were run on a computing cluster.
-- `Prompts.md` describes the three prompts of the process (Appendix D of the thesis) and gives the semantic clustering prompt for both versions of Qwen3.
-- `LLM Topics - K Selection CV.ipynb` selects the number of topics by cross-validation.
-- `outputs/qwen3_14b/` and `outputs/qwen3_8b/` hold the saved results of the process: the discovered topics, the input and the result of the semantic clustering, and the topic assignments for the selected number of topics (130 for Qwen3-14B, 40 for Qwen3-8B).<br>
-  With these files the main notebook can be run without a GPU.
+The process has the following steps, in this order.<br>
+The steps that query Qwen3 need a GPU and were run on a computing cluster.<br>
+Every step is run once for each version of Qwen3 (`qwen3_14b` and `qwen3_8b`).
+
+1. `LLM Qwen - RAID for Thesis.ipynb`, first part: prepares the input files of Qwen3 in `data/`.
+2. `topic_discovery_queries.py`: Qwen3 proposes topics for the discovery documents (Prompt 1).
+3. `check_topic_discovery.ipynb`: checks the answers and cleans the topic labels.
+4. Semantic clustering of the topic labels (Prompt 3).<br>
+   `Prompts.md` gives the prompt for both versions of Qwen3, and describes the three prompts of the process (Appendix D of the thesis).
+5. `check_semantic_clustering.ipynb`: checks the clusters and ranks them.<br>
+   The first $K$ clusters are the fixed topics.
+6. `fixed_topic_distribution_queries.py` (training documents) and `discovery_test_topic_distribution_queries.py` (discovery and test documents): Qwen3 assigns every document weights over the fixed topics (Prompt 2).
+7. `check_topic_distribution.ipynb` and `check_discovery_test_topic_distribution.ipynb`: check the answers and apply the output adjustment.
+8. `LLM Topics - K Selection CV.ipynb`: selects the number of topics $K$ by cross-validation.<br>
+   Steps 6 and 7 are run for every candidate $K$ before it.
+9. `LLM Qwen - RAID for Thesis.ipynb`, the rest of the notebook: estimates the fingerprints and attributes the test documents.<br>
+   The version of Qwen3 is selected in the notebook with `TOPIC_MODEL_KEY`.
+
+The scripts are run as follows, here for Qwen3-14B with 130 topics:
+
+```
+python topic_discovery_queries.py --model-key qwen3_14b
+python fixed_topic_distribution_queries.py --model-key qwen3_14b --topic-method semantic --top-k 130
+python discovery_test_topic_distribution_queries.py --model-key qwen3_14b --topic-method semantic --top-k 130 --split discovery
+python discovery_test_topic_distribution_queries.py --model-key qwen3_14b --topic-method semantic --top-k 130 --split test
+```
+
+`outputs/qwen3_14b/` and `outputs/qwen3_8b/` hold the saved results of steps 2 to 7: the discovered topics, the input and the result of the semantic clustering, and the adjusted topic assignments for the selected number of topics (130 for Qwen3-14B, 40 for Qwen3-8B).<br>
+With these files, step 9 can be run without a GPU.
 
 ## Order of running
 
 1. The notebooks of the methods can be run independently of each other.<br>
    Each of them saves the predictions of the test documents in `RAID Length Analysis/`, and the topic-based ones also save topic vectors in `RAID Topic Vectors/`.
-2. BERTopic is run in three steps: run `BERTopic - RAID for Thesis.ipynb` up to the cell that saves the documents in `Embedding Data/`, run `Embedding Data/compute_embeddings.py`, and then continue the notebook.
-3. `RAID - Fingerprint Interpretability.ipynb` is run after `LLM Qwen - RAID for Thesis.ipynb`, which saves the fingerprints it reads.
+2. BERTopic is run in three steps: run `BERTopic - RAID for Thesis.ipynb` up to the cell that saves the documents in `Embedding Data/`, run `Embedding Data/compute_embeddings.py`, and then continue the notebook.<br>
+   `BERTopic - Hyperparameter.ipynb` reads the same embeddings, so it is run after the first two steps.
+3. `RAID - Fingerprint Interpretability.ipynb` is run after `LLM Qwen - RAID for Thesis.ipynb`, which saves the fingerprints it reads.<br>
+   `Topic Vector Only Classifier - RAID.ipynb` needs the topic vectors of both versions of Qwen3, so the LLMTopic notebook is run once for each version before it.
 4. `Topic Vector Only Classifier - RAID.ipynb` and `Topic-Aware SVM (LDA) - RAID.ipynb` are run after the notebooks of the methods, since they read the saved topic vectors.
 5. The notebooks of the length analysis and of the confidence intervals only read the prediction files in `RAID Length Analysis/`.<br>
    These files are included, so both notebooks can be run directly.
@@ -92,10 +115,9 @@ All the notebooks are uploaded with their outputs, so the results can also be re
 
 The following files are created by the code and are not uploaded, mostly because of their size: the document embeddings, the topic vectors, the fingerprints of LLMTopic, the intermediate files of the hyperparameter searches, and the texts of RAID.
 
-Two steps of LLMTopic cannot be reproduced from the repository alone.<br>
 The raw answers of Qwen3 are not included, and the topic assignments are included only for the selected number of topics.<br>
-Therefore `LLM Topics - K Selection CV.ipynb`, which needs the assignments for every candidate number of topics, can be run only after the assignment script is run for each of them.<br>
-The quality checks that were made on the raw answers are not included either.
+Therefore the four `check_` notebooks and `LLM Topics - K Selection CV.ipynb` can be run only after the scripts that query Qwen3 are run.<br>
+Their saved outputs show the results.
 
 The figures in the thesis are restyled versions of the plots that the notebooks produce, with the same data.
 
